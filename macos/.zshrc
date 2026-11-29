@@ -168,3 +168,6 @@ export PATH=$HOME/bin:~/.composer/vendor/bin:$PATH
 # >>> mise:activate >>> managed by mise - do not edit between markers
 eval "$(mise activate zsh)"
 # <<< mise:activate <<<
+
+# Added by Kiri: its docker and kiri commands (kiri setup --uninstall removes this)
+case ":$PATH:" in *":$HOME/.kiri/bin:"*) ;; *) export PATH="$PATH:$HOME/.kiri/bin" ;; esac

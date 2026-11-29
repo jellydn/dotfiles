@@ -146,7 +146,7 @@ id = '0D3A724A-7BA9-4264-8E7A-D9AB45584998'
     actionIdentifier = 'tuna.common-actions/open'
     behavior = 'run'
     presentation = 'automatic'
-    subjectIdentifiers = [ 'tuna.applications//Applications/Orca.app' ]
+    subjectIdentifiers = [ 'tuna.applications//Applications/Oak.app' ]
     type = 'savedCommand'
 
     [hotkeys.custom.shortcut]
@@ -165,20 +165,6 @@ id = '0EBC3701-8AE3-4270-92FC-4000A3D5BF98'
 
     [hotkeys.custom.shortcut]
     carbonKeyCode = 15
-    carbonModifiers = 6912
-
-[[hotkeys.custom]]
-id = '1A38271A-577B-4194-BEBE-D2C75F9AB754'
-
-    [hotkeys.custom.command]
-    actionIdentifier = 'tuna.common-actions/open'
-    behavior = 'run'
-    presentation = 'automatic'
-    subjectIdentifiers = [ 'tuna.applications//Applications/Grok Bot.app' ]
-    type = 'savedCommand'
-
-    [hotkeys.custom.shortcut]
-    carbonKeyCode = 11
     carbonModifiers = 6912
 
 [[hotkeys.custom]]
@@ -202,7 +188,7 @@ id = '46DCD1EA-F7B8-45F9-AE69-32A96379A900'
     actionIdentifier = 'tuna.common-actions/open'
     behavior = 'run'
     presentation = 'automatic'
-    subjectIdentifiers = [ 'tuna.applications//Applications/ChatGPT Classic.app' ]
+    subjectIdentifiers = [ 'tuna.applications//Applications/ChatGPT.app' ]
     type = 'savedCommand'
 
     [hotkeys.custom.shortcut]
@@ -244,7 +230,7 @@ id = '5DDF9320-7FA0-445D-9069-85E6B23F65C0'
     actionIdentifier = 'tuna.common-actions/open'
     behavior = 'run'
     presentation = 'automatic'
-    subjectIdentifiers = [ 'tuna.applications//Applications/Zed Preview.app' ]
+    subjectIdentifiers = [ 'tuna.applications//Applications/T3 Code (Beta).app' ]
     type = 'savedCommand'
 
     [hotkeys.custom.shortcut]
@@ -328,7 +314,7 @@ id = 'C64AFE07-0DDC-4A22-99E8-C193AE9AF4BF'
     actionIdentifier = 'tuna.common-actions/open'
     behavior = 'run'
     presentation = 'automatic'
-    subjectIdentifiers = [ 'tuna.applications//Applications/Rex Beta.app' ]
+    subjectIdentifiers = [ 'tuna.applications//Applications/Rex.app' ]
     type = 'savedCommand'
 
     [hotkeys.custom.shortcut]
@@ -346,7 +332,7 @@ id = 'E8181378-2302-4F33-8AF0-31A9A06D806E'
     type = 'savedCommand'
 
     [hotkeys.custom.shortcut]
-    carbonKeyCode = 16
+    carbonKeyCode = 11
     carbonModifiers = 6912
 
 [[hotkeys.custom]]

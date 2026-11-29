@@ -13,8 +13,8 @@
 		],
 		"dock": "left",
 		"inline_assistant_model": {
-			"provider": "ollama",
-			"model": "gpt-oss:120b-cloud"
+			"provider": "Llama",
+			"model": "local-model"
 		},
 		"default_model": {
 			"provider": "opencode",

@@ -301,6 +301,7 @@ stow -D common
 - [mise-en-place](https://github.com/jdx/mise) - The front-end to your dev env.
 - [Zed](https://zed.dev/) - High-performance, multiplayer code editor with AI features
 - [Cursor](https://cursor.com/) - AI-first code editor
+- [Llama](https://llama.app/) - Menu bar app that runs local open models with an OpenAI-compatible API
 - [Neovim](https://neovim.io/) - Hyperextensible Vim-based text editor (configured as submodule)
 - [Helix](https://helix-editor.com/) - Post-modern modal text editor
 - [Ghostty](https://github.com/ghostty-org/ghostty) - 👻 Fast, feature-rich, cross-platform terminal emulator (shared keys: [`docs/terminal-keys.md`](docs/terminal-keys.md))

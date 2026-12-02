@@ -363,6 +363,34 @@ id = 'F4C8320A-5439-4255-8573-58714E9C9DF2'
     carbonKeyCode = 48
     carbonModifiers = 6912
 
+[[hotkeys.custom]]
+id = 'd1ae195f-8819-43f5-93b2-d95a6ad59f70'
+
+    [hotkeys.custom.command]
+    actionIdentifier = 'tuna.common-actions/run-text-as-shell-command'
+    behavior = 'run'
+    presentation = 'hidden'
+    subjectIdentifiers = [ 'text:/usr/bin/open /Users/huynhdung/.config/dinky' ]
+    type = 'savedCommand'
+
+    [hotkeys.custom.shortcut]
+    carbonKeyCode = 35
+    carbonModifiers = 6912
+
+[[hotkeys.custom]]
+id = 'd97b4376-7a84-454e-a998-fb086b0ac967'
+
+    [hotkeys.custom.command]
+    actionIdentifier = 'tuna.common-actions/run-text-as-shell-command'
+    behavior = 'run'
+    presentation = 'hidden'
+    subjectIdentifiers = [ 'text:/opt/homebrew/bin/dinky reload-config' ]
+    type = 'savedCommand'
+
+    [hotkeys.custom.shortcut]
+    carbonKeyCode = 32
+    carbonModifiers = 6912
+
 [settings]
 appPresentationMode = 'never'
 comboModeDoublePressTrigger = 'leftCommand'

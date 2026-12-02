@@ -17,6 +17,8 @@
 "~/.config/rectangle" = { source = "../macos-home/.config/rectangle", mode = "symlink" }
 "~/.config/leader-key" = { source = "../macos-home/.config/leader-key", mode = "symlink" }
 "~/.config/tuna" = { source = "../macos-home/.config/tuna", mode = "symlink" }
+"~/.config/dinky" = { source = "../macos-home/.config/dinky", mode = "symlink" }
+"~/.config/poof" = { source = "../macos-home/.config/poof", mode = "symlink" }
 
 # VS Code does not use XDG paths on macOS.
 "~/Library/Application Support/Code/User/settings.json" = { source = "../Code/User/settings.json", mode = "symlink" }
@@ -35,6 +37,7 @@ adopt = true
 "crmne/tap" = "https://github.com/crmne/homebrew-tap.git"
 "jithin-sabu/tap" = "https://github.com/jithin-sabu/homebrew-tap.git"
 "smol-machines/tap" = "https://github.com/smol-machines/homebrew-tap.git"
+"mikker/tap" = "https://github.com/mikker/homebrew-tap.git"
 
 [bootstrap.packages]
 "brew:fish" = "latest"
@@ -55,6 +58,10 @@ adopt = true
 "brew-cask:crmne/tap/zapfast" = "latest"
 "brew-cask:jithin-sabu/tap/purge" = "latest"
 "brew-cask:llama-app" = "latest"
+# Window manager on native Spaces and the snippet expander; both read TOML from
+# macos/.config/, so the casks travel with the dotfiles.
+"brew-cask:mikker/tap/dinky" = "latest"
+"brew-cask:mikker/tap/poof" = "latest"
 
 [tasks.bootstrap]
 description = "SketchyBar app font and SbarLua (no brew token)"

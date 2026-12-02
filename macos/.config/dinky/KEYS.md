@@ -43,6 +43,7 @@ Floating: Finder, System Settings, dialogs, QEMU and anything that cannot go ful
 | Key | Action |
 | --- | --- |
 | `ctrl+opt+cmd+h/j/k/l` | Focus left / down / up / right |
+| `opt+ctrl+←/↓/↑/→` | Focus the same way with arrows |
 | `opt+h/j/k/l` | Focus left / down / up / right (shorter) |
 | `opt+shift+h/j/k/l` | Move window in the layout tree |
 | `ctrl+←` / `ctrl+→` | Previous / next workspace on this display |
@@ -66,3 +67,74 @@ Floating: Finder, System Settings, dialogs, QEMU and anything that cannot go ful
 - Mission Control's Space strip is the real state: one native Space per workspace.
 
 Config: `macos/.config/dinky/dinky.toml`, linked as `~/.config/dinky`.
+
+## When something looks broken
+
+**A workspace switch reports success but nothing moves.** The log
+(`~/Library/Logs/dinky.log`) then shows `gave up on Space N; waiting for pending
+Space N`: one switch never landed and the rest queue behind it. Quit and reopen
+dinky; the pending state is in memory only. `dinky doctor` stays clean throughout.
+
+**The workspace changes by itself.** That is `follow-app-activation` obeying an app
+that activated in the background, not a stray keypress. The log names it, for
+example `activate Canary Mail: followed workspace 1 -> 4`. To stop one app doing
+it, name its bundle ID:
+
+```toml
+[follow-app-activation]
+enabled = true
+exclude-apps = ['io.canarymail.mac']
+```
+
+An excluded app then keeps its windows where they are, and Cmd-Tab to it no
+longer switches Space.
+
+## Apps that do not pull the workspace
+
+Excluded from `follow-app-activation`: Canary Mail, Mail, Slack, Teams, Telegram
+and Messages, because a background sync activating them moved the workspace with
+no key pressed; and every menu bar app in the floating list (Neat, Oak,
+BetterDisplay, CodexBar, Flux, Tailscale, GoTiengViet, lghub, keybinder, Poof,
+dinky, Rectangle, Tuna), because clicking such an icon is not a request for a
+workspace. Following Neat switched 6 -> 1 mid-click and hid its panel, which made
+it flash and never appear. Their windows still tile on their own
+workspace; Cmd-Tab to one now shows only its menu bar until you switch there
+yourself with `opt+<letter>`.
+
+## Floating windows
+
+These never take part in a layout: menu bar and HUD apps, whose panels are made
+to be glanced at and dismissed. A `layout floating` rule decides before the
+window is placed, so it never tiles even for a moment.
+
+Finder · System Settings · Neat · BetterDisplay · CodexBar · Flux · Oak ·
+Tailscale · GoTiengViet · lghub · keybinder · Poof · dinky · Rectangle · Tuna
+
+FlashSpace floated only Finder, System Settings, FlashSpace and Tuna; the rest
+are menu bar agents (`LSUIElement`) found on this machine.
+
+**Not floated on purpose:** Hex and Llama. They are `LSUIElement` too, but their
+windows are real workspaces that benefit from tiling. Add the same rule to float
+one:
+
+```toml
+[[rules]]
+app-id = 'anomaly.hex'
+run = 'layout floating'
+```
+
+## Neat, still open
+
+Neat 0.0.65 is an early Electron build whose panel closes right after it opens,
+so a click on its icon flashes and focus falls back to the previous app. Recorded
+here so the same investigation is not repeated:
+
+- **Neat holds no window when idle.** Both `dinky list-windows --app-bundle-id
+  com.electron.neat` and System Events report none, so there is nothing on another
+  Space for dinky to have misplaced.
+- **Dinky does not manage it.** The log shows `activate Neat: not followed,
+  excluded by config`, and no Neat window was ever listed, so dinky neither tiles
+  nor moves it.
+- **Cause not established.** Either the panel closes itself on blur, or another
+  app takes focus in the same instant. The deciding test is `dinky enable off`
+  for one click, then `dinky enable on`.

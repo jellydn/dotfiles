@@ -1,0 +1,62 @@
+# Text, tokens and symbols. Unknown {{tokens}} are left as typed, so a
+# snippet may contain literal {{like}} this.
+
+[[snippets]]
+trigger = ";;date"
+replace = "{{date}}"
+description = "Today, yyyy-MM-dd"
+
+[[snippets]]
+trigger = ";;time"
+replace = "{{time}}"
+description = "Now, HH:mm"
+
+[[snippets]]
+trigger = ";;now"
+replace = "{{datetime}}"
+description = "Date and time"
+
+[[snippets]]
+trigger = ";;uuid"
+replace = "{{uuid}}"
+description = "Fresh UUID"
+
+[[snippets]]
+trigger = ";;clip"
+replace = "{{clipboard}}"
+description = "Clipboard contents"
+
+[[snippets]]
+trigger = ";;td"
+replace = "TODO: {{cursor}}"
+description = "Todo marker"
+
+[[snippets]]
+trigger = ";;emd"
+replace = "—"
+description = "Em dash"
+
+[[snippets]]
+trigger = ";;ar"
+replace = "→"
+description = "Arrow"
+
+[[snippets]]
+trigger = ";;ck"
+replace = "✓"
+description = "Tick"
+
+[[snippets]]
+trigger = ";;xx"
+replace = "✗"
+description = "Cross"
+
+[[snippets]]
+trigger = ";;sh"
+replace = '¯\_(ツ)_/¯'
+description = "Shrug"
+
+[[snippets]]
+trigger = ";;deg"
+replace = "°"
+description = "Degree sign"

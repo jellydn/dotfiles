@@ -1,0 +1,68 @@
+# Chat and quick replies.
+
+[[snippets]]
+trigger = ";;ng"
+replace = "Sounds good."
+description = "Agree"
+
+[[snippets]]
+trigger = ";;ty"
+replace = "Thanks!"
+description = "Thank someone"
+
+[[snippets]]
+trigger = ";;np"
+replace = "No problem."
+description = "Answer an apology"
+
+[[snippets]]
+trigger = ";;omw"
+replace = "On my way."
+description = "Travelling"
+
+[[snippets]]
+trigger = ";;bbl"
+replace = "Be back later."
+description = "Stepping away"
+
+[[snippets]]
+trigger = ";;afk"
+replace = "AFK for a bit."
+description = "Away, short"
+
+[[snippets]]
+trigger = ";;gon"
+replace = "Looking into it now, back shortly."
+description = "Started, no answer yet"
+
+[[snippets]]
+trigger = ";;awa"
+replace = "Away from my desk; will reply when I'm back."
+description = "Away, longer"
+
+# One-liners
+
+[[snippets]]
+trigger = ";;1m"
+replace = "One moment, please."
+description = "Need a minute"
+
+[[snippets]]
+trigger = ";;eta"
+replace = "I will tell you the time soon."
+description = "No ETA yet"
+
+[[snippets]]
+trigger = ";;brb"
+replace = "Back in a moment."
+description = "Very short away"
+
+[[snippets]]
+trigger = ";;sry"
+replace = "Sorry about that."
+description = "Apologise"
+
+[[snippets]]
+trigger = ";;ping"
+replace = "Ping me when you are free."
+description = "Ask for attention later"

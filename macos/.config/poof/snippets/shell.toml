@@ -1,0 +1,61 @@
+# Shell and ops. These are typed in a terminal, so Return is the delimiter.
+
+[[snippets]]
+trigger = ";;curl"
+replace = "curl -sS {{cursor}}"
+description = "Quiet curl with errors shown"
+
+[[snippets]]
+trigger = ";;gst"
+replace = "git status --short --branch"
+description = "Short status"
+
+[[snippets]]
+trigger = ";;gd"
+replace = "git diff"
+description = "Working tree diff"
+
+[[snippets]]
+trigger = ";;gds"
+replace = "git diff --staged"
+description = "Staged diff"
+
+[[snippets]]
+trigger = ";;gl"
+replace = "git log --oneline -20"
+description = "Recent commits"
+
+[[snippets]]
+trigger = ";;gc"
+replace = "git commit -m \"{{cursor}}\""
+description = "Commit with message"
+
+[[snippets]]
+trigger = ";;rg"
+replace = "rg -n {{cursor}}"
+description = "Search with line numbers"
+
+[[snippets]]
+trigger = ";;tma"
+replace = "tmux attach -t {{cursor}}"
+description = "Attach to a tmux session"
+
+[[snippets]]
+trigger = ";;dk"
+replace = "docker ps --format 'table {{.Names}}\t{{.Status}}'"
+description = "Container names and status"
+
+[[snippets]]
+trigger = ";;dl"
+replace = "docker logs -f {{cursor}}"
+description = "Follow container logs"
+
+[[snippets]]
+trigger = ";;co"
+replace = "zed ."
+description = "Open the editor here"
+
+[[snippets]]
+trigger = ";;pj"
+replace = "| jq ."
+description = "Pretty-print JSON"

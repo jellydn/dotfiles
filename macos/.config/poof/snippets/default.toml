@@ -1,0 +1,9 @@
+# Poof recreates this file with its own demo snippets (":date", ":time", ":clip")
+# whenever it is missing, so it stays here — with one deliberate snippet under
+# the ";" prefix instead of a second prefix to remember. Keep it non-empty:
+# an empty file makes Poof report "no snippets found".
+
+[[snippets]]
+trigger = ";;cfg"
+replace = "~/.config/poof"
+description = "Path to the Poof config"

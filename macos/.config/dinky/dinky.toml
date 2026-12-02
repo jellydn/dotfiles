@@ -13,9 +13,39 @@ workspaces = 9                  # 1 Code, 2 Browser, 3 Terminal, 4 Email, 5 Tool
 follow-space-order = false      # true renumbers workspaces when you reorder Spaces in Mission Control
 default-layout = 'tiles'        # tiles (dwindle) | dwindle | accordion | fixed | scrolling | master
 default-tiling = true           # false leaves workspaces untiled unless overridden
-follow-app-activation = true    # Cmd-Tab and Dock clicks switch Spaces the fast way
 float-windows-without-fullscreen = true   # progress windows, About, Calculator and the like float
 fullscreen-width = 1.0          # share of the width a fullscreen window, or a window alone, takes, centred
+
+# Mail and chat activate in the background when a message arrives. Following them
+# moved the workspace with no key pressed, so they keep their windows in place;
+# Cmd-Tab to one shows its menu bar until you switch there yourself.
+# A table must sit after the top-level keys above, or TOML reads those as its own.
+[follow-app-activation]
+enabled = true
+exclude-apps = [
+  'io.canarymail.mac',          # Canary Mail
+  'com.apple.mail',             # Mail
+  'com.tinyspeck.slackmacgap',  # Slack
+  'com.microsoft.teams2',       # Teams
+  'ru.keepcoder.Telegram',      # Telegram
+  'com.apple.MobileSMS',        # Messages
+  # Menu bar and HUD apps. Activating one is a click on an icon or a sync, never
+  # a request for a workspace: following Neat switched 6 -> 1 mid-click and hid
+  # its panel, which is what made it flash and never appear.
+  'com.electron.neat',          # Neat
+  'com.productsway.oak.app',    # Oak
+  'pro.betterdisplay.BetterDisplay',
+  'com.steipete.codexbar',      # CodexBar
+  'org.herf.Flux',              # Flux
+  'io.tailscale.ipn.macsys',    # Tailscale
+  'com.trankynam.GoTiengViet',  # GoTiengViet
+  'com.logi.ghub',              # lghub
+  'com.keybinder.desktop',      # keybinder
+  'com.brnbw.Poof',             # Poof
+  'com.brnbw.dinky',            # dinky
+  'com.knollsoft.Rectangle',    # Rectangle
+  'com.brnbw.Tuna',             # Tuna
+]
 
 # FlashSpace put 6-8 on the laptop screen and 1-5 on the 4K. While the laptop
 # screen is closed they fall back to the main display, as any unconnected one does.
@@ -36,11 +66,12 @@ size = 0.6                      # the master's share of the display beside the s
 side = 'left'                   # left | right | center: the master's side
 
 [gaps]
-inner = 8                       # or { horizontal = 8, vertical = 8 }
+# 16 between neighbours: the 4 point focus border sits inside that gap, so 16
+# leaves about 12 points of clear space, which 8 did not.
+inner = 16                      # or { horizontal = 16, vertical = 16 }
 # Top margin clears the menu bar (30), Oak's clock pill (33 tall) and
-# sketchybar when it runs (height 30), plus the usual 8 point gap. Overlap
-# over the top edge is what made the HUD sit on window title bars.
-outer = { top = 38, bottom = 8, left = 8, right = 8 }
+# sketchybar when it runs (height 30), plus the same 12 point edge gap.
+outer = { top = 42, bottom = 12, left = 12, right = 12 }
 
 [borders]
 enabled = true
@@ -78,9 +109,69 @@ cmd = 'both'
 shift = 'both'
 
 # Windows that float instead of moving, as in FlashSpace's floatingApps.
+# Menu bar and HUD apps: their panels are glanceable, not part of a layout.
 [[rules]]
 app-id = 'com.apple.systempreferences'
 run = 'layout floating'
+
+[[rules]]
+app-id = 'com.apple.finder'
+run = 'layout floating'
+
+[[rules]]
+app-id = 'com.electron.neat'
+run = 'layout floating'
+
+[[rules]]
+app-id = 'pro.betterdisplay.BetterDisplay'
+run = 'layout floating'
+
+[[rules]]
+app-id = 'com.steipete.codexbar'
+run = 'layout floating'
+
+[[rules]]
+app-id = 'org.herf.Flux'
+run = 'layout floating'
+
+[[rules]]
+app-id = 'com.productsway.oak.app'
+run = 'layout floating'
+
+[[rules]]
+app-id = 'io.tailscale.ipn.macsys'
+run = 'layout floating'
+
+[[rules]]
+app-id = 'com.trankynam.GoTiengViet'
+run = 'layout floating'
+
+[[rules]]
+app-id = 'com.logi.ghub'
+run = 'layout floating'
+
+[[rules]]
+app-id = 'com.keybinder.desktop'
+run = 'layout floating'
+
+[[rules]]
+app-id = 'com.brnbw.Poof'
+run = 'layout floating'
+
+[[rules]]
+app-id = 'com.brnbw.dinky'
+run = 'layout floating'
+
+[[rules]]
+app-id = 'com.knollsoft.Rectangle'
+run = 'layout floating'
+
+[[rules]]
+app-id = 'com.brnbw.Tuna'
+run = 'layout floating'
+
+# Hex and Llama are menu bar apps too, but their windows are real workspaces,
+# so they stay tiled.
 
 # --- workspace 1: Code ------------------------------------------------------
 [[rules]]
@@ -405,6 +496,13 @@ alt-h = 'focus left'
 alt-j = 'focus down'
 alt-k = 'focus up'
 alt-l = 'focus right'
+
+# Arrows for the same thing. Option+arrow alone is left unbound on purpose: it
+# moves by word in every text field, so binding it would break typing.
+alt-ctrl-left = 'focus left'
+alt-ctrl-down = 'focus down'
+alt-ctrl-up = 'focus up'
+alt-ctrl-right = 'focus right'
 alt-shift-h = 'move left'
 alt-shift-j = 'move down'
 alt-shift-k = 'move up'

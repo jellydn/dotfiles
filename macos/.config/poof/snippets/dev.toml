@@ -1,0 +1,52 @@
+# Dev snippets. Blocks end without a trailing newline: press Return as the
+# delimiter, not Space, so no stray space lands at the end of the block.
+
+[[snippets]]
+trigger = ";;log"
+replace = "console.log({{cursor}})"
+description = "Debug log"
+
+[[snippets]]
+trigger = ";;try"
+replace = "try {\n  {{cursor}}\n} catch (error) {\n  console.error(error)\n}"
+description = "try/catch block"
+
+[[snippets]]
+trigger = ";;asy"
+replace = "async function {{cursor}}() {\n  \n}"
+description = "Async function"
+
+[[snippets]]
+trigger = ";;fx"
+replace = "FIXME: {{cursor}}"
+description = "Fixme marker"
+
+[[snippets]]
+trigger = ";;cb"
+replace = "```"
+description = "Code fence"
+
+[[snippets]]
+trigger = ";;cbts"
+replace = "```ts"
+description = "TypeScript fence"
+
+[[snippets]]
+trigger = ";;cbsh"
+replace = "```sh"
+description = "Shell fence"
+
+[[snippets]]
+trigger = ";;cmd"
+replace = "```\n{{cursor}}\n```"
+description = "Empty block"
+
+[[snippets]]
+trigger = ";;lnk"
+replace = "[{{cursor}}]()"
+description = "Markdown link"
+
+[[snippets]]
+trigger = ";;tbl"
+replace = "| {{cursor}} | |\n| --- | --- |\n| | |"
+description = "Markdown table"

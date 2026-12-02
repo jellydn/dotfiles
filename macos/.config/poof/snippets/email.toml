@@ -1,0 +1,71 @@
+# Email — Simplified Technical English: short sentences, one instruction each.
+
+[[snippets]]
+trigger = ";;hi"
+replace = "Hi {{cursor}},"
+description = "Greeting, casual"
+
+[[snippets]]
+trigger = ";;hlo"
+replace = "Hello {{cursor}},"
+description = "Greeting, formal"
+
+[[snippets]]
+trigger = ";;br"
+replace = "Best regards,"
+description = "Sign-off"
+
+[[snippets]]
+trigger = ";;kr"
+replace = "Kind regards,"
+description = "Sign-off, formal"
+
+[[snippets]]
+trigger = ";;ch"
+replace = "Regards,"
+description = "Sign-off, short"
+
+[[snippets]]
+trigger = ";;sig"
+replace = "Best regards,\nDung Huynh"
+description = "Full signature"
+
+[[snippets]]
+trigger = ";;fy"
+replace = "Please send me the status of this."
+description = "Follow up"
+
+[[snippets]]
+trigger = ";;ap"
+replace = "I am sorry for the late reply."
+description = "Late reply"
+
+[[snippets]]
+trigger = ";;sch"
+replace = "Do you have 30 minutes this week? Please tell me a time that suits you."
+description = "Ask for a meeting"
+
+[[snippets]]
+trigger = ";;att"
+replace = "The file is attached."
+description = "Attachment"
+
+[[snippets]]
+trigger = ";;lm"
+replace = "Please tell me if this works."
+description = "Hand the decision back"
+
+[[snippets]]
+trigger = ";;dec"
+replace = "Thank you for the offer. I cannot accept it this time."
+description = "Decline"
+
+[[snippets]]
+trigger = ";;nw"
+replace = "This is not a problem."
+description = "Reassure"
+
+[[snippets]]
+trigger = ";;thx"
+replace = "Thank you."
+description = "Thanks, full word"

@@ -162,11 +162,13 @@ dotfiles/
 │   ├── .zshrc          # Zsh configuration
 │   ├── .config/
 │   │   ├── fish/       # Fish local overrides
-│   │   ├── flashspace/ # FlashSpace workspace manager
+│   │   ├── dinky/      # Dinky tiling window manager (native Spaces)
+│   │   ├── flashspace/ # FlashSpace workspace manager (deprecated, see dinky)
 │   │   ├── karabiner/  # Keyboard customization
 │   │   ├── leader-key/ # Leader Key app
+│   │   ├── poof/       # Poof text snippet expander
 │   │   ├── qmk/        # QMK keyboard firmware
-│   │   ├── rectangle/  # Window management
+│   │   ├── rectangle/  # Window snapping (deprecated, see dinky)
 │   │   ├── sketchybar/ # Status bar
 │   │   ├── tmux/       # Tmux local overrides
 │   │   ├── tuna/       # Tuna launcher (config.toml, prompts)
@@ -311,8 +313,8 @@ stow -D common
 - [herdr-file-viewer](https://github.com/smarzban/herdr-file-viewer) - Git-aware read-only file viewer in a herdr split/tab
 - [lazygit](https://github.com/jesseduffield/lazygit) - Simple terminal UI for git
 - [hunk](https://github.com/jaredallard/hunk) - Blazing-fast git pager in Go
-- [FlashSpace](https://github.com/wojciech-kulik/FlashSpace) - Blazingly fast virtual workspace manager for macOS
-- [Rectangle](https://github.com/rxhanson/Rectangle) - Window management for macOS
+- [dinky](https://github.com/mikker/dinky) - Tiling on native macOS Spaces, with an accordion and a scrolling layout
+- [Poof](https://github.com/mikker/Poof) - Text snippet expander driven by TOML in this repo
 - [SketchyBar](https://felixkratz.github.io/SketchyBar/) - Highly customizable macOS status bar
 - [karabiner-elements](https://karabiner-elements.pqrs.org) - Powerful keyboard customizer for macOS
 - [leader-key](https://github.com/mikker/LeaderKey.app) - Faster than your launcher
@@ -380,6 +382,9 @@ See the [Kiri documentation](https://docs.runkiri.com/) for installation and run
 
 Tools no longer the primary choice (configs preserved in repo for occasional use):
 
+- [FlashSpace](https://github.com/wojciech-kulik/FlashSpace) - Virtual workspace manager (replaced by dinky)
+- [Rectangle](https://github.com/rxhanson/Rectangle) - Window snapping (replaced by dinky, turned off)
+- [borders](https://github.com/FelixKratz/borders) - Window borders (dinky draws its own)
 - [Raycast](https://www.raycast.com/) - Launcher (replaced by Tuna)
 - [fnm](https://github.com/Schniz/fnm) - Node.js version manager (replaced by mise)
 - [sourcetreeapp](https://www.sourcetreeapp.com/) - Git GUI
@@ -583,12 +588,12 @@ The backup process protects these configurations:
 
 ### Window Management
 
-- **macOS**: [FlashSpace](macos/.config/flashspace/KEYS.md) for workspaces; Yabai + SKHD still available for tiling
+- **macOS**: [dinky](macos/.config/dinky/KEYS.md) for workspaces and tiling on native Spaces; Yabai + SKHD still available for tiling
 - **Linux**: Supports Hyprland, i3, Niri, and other window managers
 
-### FlashSpace (workspaces)
+### dinky (workspaces and tiling)
 
-Option + first letter. Full cheat sheet: [`macos/.config/flashspace/KEYS.md`](macos/.config/flashspace/KEYS.md)
+Nine native Spaces, Option + first letter. Full cheat sheet: [`macos/.config/dinky/KEYS.md`](macos/.config/dinky/KEYS.md)
 
 | `opt+` | Workspace | Display |
 | --- | --- | --- |
@@ -600,8 +605,11 @@ Option + first letter. Full cheat sheet: [`macos/.config/flashspace/KEYS.md`](ma
 | `w` | **W**ork | Laptop |
 | `m` | Chat (**m**essages) | Laptop |
 | `r` | **R**elax | Laptop |
+| `a` | **A**gents | External |
 
-`opt+tab` workspace switcher · `ctrl+opt+shift+tab` Space Control · `ctrl+opt+cmd+hjkl` focus
+`ctrl+opt+cmd+letter` moves the front window to that workspace · `ctrl+opt+cmd+hjkl` or `opt+ctrl+arrows` focus · `opt+tab` back to the previous workspace · `ctrl+←/→` previous and next · `opt+,` accordion · `opt+/` tiles.
+
+A new window lands on its workspace's Space by rule, from the 68 app rules in `macos/.config/dinky/dinky.toml`. Menu bar and HUD apps — Neat, BetterDisplay, CodexBar, Flux, Oak, Tailscale and the rest — float instead, and mail and chat are excluded from following app activation so a background sync cannot move you.
 
 ### Tuna (launcher)
 
@@ -616,7 +624,15 @@ Hyper = `ctrl+opt+cmd+shift` (Right-Cmd). Full cheat sheet: [`macos/.config/tuna
 
 Combo first letters: `e` Zen · `t` terminal · `f` Finder · `m` Mail · `n` Notes · `d` Downloads · `h` Home
 
-Hyper first letters: `a` Delta · `b` Bot · `c` Code · `d` Kiri · `e` Zen · `g` GPT Classic · `k` Activity Monitor · `m` Mail · `r` Spotify · `s` Slack · `t` Teams · `w` ChatGPT · `y` Brave · `z` Zed · `return` Alacritty
+Hyper first letters: `a` Amp · `b` Brave · `c` T3 Code · `d` Kiri · `e` Zen · `g` ChatGPT · `k` Activity Monitor · `m` Canary Mail · `o` Oak · `r` Spotify · `s` Slack · `t` Teams · `w` Rex · `z` Delta · `return` Alacritty · `tab` Ghostty · `p` the dinky config folder · `u` reload the dinky config
+
+### Poof (snippets)
+
+Type a trigger, get text, anywhere. Config: [`macos/.config/poof/`](macos/.config/poof/SNIPPETS.md), symlinked as `~/.config/poof`, which Poof watches — a save applies at once.
+
+Two semicolons, so no trigger can be reached by accident in Vim's normal mode: `;;sig` · `;;date` · `;;gst` · `;;mail`. 65 triggers: 62 across five files (email, chat, text, dev, shell), one in Poof's own sample file, and three contact details in `snippets/local.toml`, which git ignores because this repository is public.
+
+Poof needs Accessibility, and after editing many files at once use **Reload Snippets** in its menu: the watcher can keep the old triggers in memory.
 
 ### Terminal keys
 

@@ -14,7 +14,6 @@
 "~/.zshrc" = { source = "../macos-home/.zshrc", mode = "symlink" }
 "~/yabai.sh" = { source = "../macos-home/yabai.sh", mode = "symlink" }
 "~/.config/sketchybar" = { source = "../macos-home/.config/sketchybar", mode = "symlink" }
-"~/.config/rectangle" = { source = "../macos-home/.config/rectangle", mode = "symlink" }
 "~/.config/leader-key" = { source = "../macos-home/.config/leader-key", mode = "symlink" }
 "~/.config/tuna" = { source = "../macos-home/.config/tuna", mode = "symlink" }
 "~/.config/dinky" = { source = "../macos-home/.config/dinky", mode = "symlink" }

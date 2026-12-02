@@ -1,0 +1,427 @@
+#:schema https://dinky.rodeo/schemas/dinky.json
+# ~/.config/dinky/dinky.toml. Saved changes take effect at once.
+# A key you leave out keeps the value shown here.
+# Every key and command: https://dinky.rodeo/configuration/
+#
+# Workspaces mirror the FlashSpace profile in ../flashspace/profiles.json:
+# same eight workspaces, same Option+letter keys, same assign keys.
+# Where FlashSpace hid and showed apps, dinky switches native Spaces, so the
+# app lists become [[rules]] that send a new window to its workspace.
+
+start-at-login = true
+workspaces = 9                  # 1 Code, 2 Browser, 3 Terminal, 4 Email, 5 Tools | 6 Work, 7 Chat, 8 Relax | 9 Agents
+follow-space-order = false      # true renumbers workspaces when you reorder Spaces in Mission Control
+default-layout = 'tiles'        # tiles (dwindle) | dwindle | accordion | fixed | scrolling | master
+default-tiling = true           # false leaves workspaces untiled unless overridden
+follow-app-activation = true    # Cmd-Tab and Dock clicks switch Spaces the fast way
+float-windows-without-fullscreen = true   # progress windows, About, Calculator and the like float
+fullscreen-width = 1.0          # share of the width a fullscreen window, or a window alone, takes, centred
+
+# FlashSpace put 6-8 on the laptop screen and 1-5 on the 4K. While the laptop
+# screen is closed they fall back to the main display, as any unconnected one does.
+[workspace-to-display]
+6 = 'built-in'
+7 = 'built-in'
+8 = 'built-in'
+
+[accordion]
+padding = 30                    # maximum points the neighbours peek out by
+orientation = 'auto'            # auto: run along the container's longer side | keep
+
+[scrolling]
+column-width = 0.49             # a new column's share of the display; a lone column fills it
+
+[master]
+size = 0.6                      # the master's share of the display beside the stack; alone it fills it
+side = 'left'                   # left | right | center: the master's side
+
+[gaps]
+inner = 8                       # or { horizontal = 8, vertical = 8 }
+# Top margin clears the menu bar (30), Oak's clock pill (33 tall) and
+# sketchybar when it runs (height 30), plus the usual 8 point gap. Overlap
+# over the top edge is what made the HUD sit on window title bars.
+outer = { top = 38, bottom = 8, left = 8, right = 8 }
+
+[borders]
+enabled = true
+width = 4
+active-color = '#e1e3e4'        # '#rrggbb' or '#rrggbbaa'
+inactive-color = '#494d64'
+order = 'below'                 # below | above (a click-through ring over the window)
+exclude-apps = []               # bundle IDs whose windows get no border
+
+[focus-follows-mouse]
+enabled = false
+delay-ms = 100                  # how long the pointer rests on a window before it takes focus
+accordion-edges = true          # resting on a peeking accordion edge focuses that window
+
+[swipe]
+enabled = false                 # the Spaces swipe focuses the next window of a tiled workspace first
+space-switch = 'instant'        # instant (focus, then switch past the edge) | native (macOS also acts); native on macOS 27+
+vertical = false                # up and down too; always native, so macOS may also open an overview
+
+[animations]
+enabled = true                  # windows glide to their tiles; off while Reduce Motion is on
+duration-ms = 150               # roughly how long a window takes to arrive
+
+[drag]
+placeholders = true             # outline where a dragged tile came from and the tile it will swap with
+split-trigger = 'off'           # off | hold | alt | ctrl | cmd | shift: what makes a drop split the tile instead of swapping
+split-delay-ms = 500            # with split-trigger = 'hold', how long the pointer rests on the tile first
+
+# Which key of each pair bindings answer to: both | left | right. With alt = 'left',
+# right Option still types special characters.
+[modifiers]
+alt = 'both'
+ctrl = 'both'
+cmd = 'both'
+shift = 'both'
+
+# Windows that float instead of moving, as in FlashSpace's floatingApps.
+[[rules]]
+app-id = 'com.apple.systempreferences'
+run = 'layout floating'
+
+# --- workspace 1: Code ------------------------------------------------------
+[[rules]]
+app-id = 'com.microsoft.VSCodeInsiders'
+run = 'move-window-to-workspace 1'
+
+[[rules]]
+app-id = 'dev.zed.Zed-Preview'
+run = 'move-window-to-workspace 1'
+
+[[rules]]
+app-id = 'com.apple.dt.Xcode'
+run = 'move-window-to-workspace 1'
+
+[[rules]]
+app-id = 'sh.waku'
+run = 'move-window-to-workspace 1'
+
+[[rules]]
+app-id = 'dev.nkzw-tech.codiff'
+run = 'move-window-to-workspace 1'
+
+# --- workspace 9: Agents ----------------------------------------------------
+# Coding agents get their own Space, apart from the editors they drive.
+[[rules]]
+app-id = 'com.ampcode.amp.macos'
+run = 'move-window-to-workspace 9'
+
+[[rules]]
+app-id = 'com.zed-industries.delta'
+run = 'move-window-to-workspace 9'
+
+[[rules]]
+app-id = 'com.t3tools.t3code'
+run = 'move-window-to-workspace 9'
+
+[[rules]]
+app-id = 'com.openai.codex'
+run = 'move-window-to-workspace 9'
+
+[[rules]]
+app-id = 'com.anysphere.sand'
+run = 'move-window-to-workspace 9'
+
+# Orca is not installed on this machine yet; match it by name so the rule
+# starts working the day it appears.
+[[rules]]
+app-name = '^Orca$'
+run = 'move-window-to-workspace 9'
+
+# --- workspace 2: Browser ---------------------------------------------------
+[[rules]]
+app-id = 'com.brave.Browser'
+run = 'move-window-to-workspace 2'
+
+[[rules]]
+app-id = 'app.zen-browser.zen'
+run = 'move-window-to-workspace 2'
+
+[[rules]]
+app-id = 'com.google.Chrome'
+run = 'move-window-to-workspace 2'
+
+[[rules]]
+app-id = 'com.apple.Safari'
+run = 'move-window-to-workspace 2'
+
+[[rules]]
+app-id = 'org.ladybird.Ladybird'
+run = 'move-window-to-workspace 2'
+
+# --- workspace 3: Terminal --------------------------------------------------
+[[rules]]
+app-id = 'org.alacritty'
+run = 'move-window-to-workspace 3'
+
+[[rules]]
+app-id = 'com.mitchellh.ghostty'
+run = 'move-window-to-workspace 3'
+
+[[rules]]
+app-id = 'com.termius-dmg.mac'
+run = 'move-window-to-workspace 3'
+
+[[rules]]
+app-id = 'com.superlogical.rex'
+run = 'move-window-to-workspace 3'
+
+[[rules]]
+app-id = 'com.apple.Terminal'
+run = 'move-window-to-workspace 3'
+
+# --- workspace 4: Email -----------------------------------------------------
+[[rules]]
+app-id = 'io.canarymail.mac'
+run = 'move-window-to-workspace 4'
+
+[[rules]]
+app-id = 'com.apple.mail'
+run = 'move-window-to-workspace 4'
+
+# --- workspace 5: Tools -----------------------------------------------------
+[[rules]]
+app-id = 'dev.kiri.app'
+run = 'move-window-to-workspace 5'
+
+[[rules]]
+app-id = 'com.apple.Notes'
+run = 'move-window-to-workspace 5'
+
+[[rules]]
+app-id = 'com.navicat.NavicatPremiumLite'
+run = 'move-window-to-workspace 5'
+
+[[rules]]
+app-id = 'com.openai.chat'
+run = 'move-window-to-workspace 5'
+
+[[rules]]
+app-id = 'today.vial'
+run = 'move-window-to-workspace 5'
+
+[[rules]]
+app-id = 'org.pqrs.Karabiner-Elements.Settings'
+run = 'move-window-to-workspace 5'
+
+[[rules]]
+app-id = 'com.apple.Preview'
+run = 'move-window-to-workspace 5'
+
+[[rules]]
+app-id = 'com.microsoft.Headlamp'
+run = 'move-window-to-workspace 5'
+
+[[rules]]
+app-id = 'com.nicoverbruggen.phpmon'
+run = 'move-window-to-workspace 5'
+
+[[rules]]
+app-id = 'org.filezilla-project.filezilla'
+run = 'move-window-to-workspace 5'
+
+[[rules]]
+app-id = 'com.apple.iCal'
+run = 'move-window-to-workspace 5'
+
+[[rules]]
+app-id = 'com.apple.reminders'
+run = 'move-window-to-workspace 5'
+
+# Tools, office and documents.
+[[rules]]
+app-id = 'org.libreoffice.script'
+run = 'move-window-to-workspace 5'
+
+[[rules]]
+app-id = 'com.microsoft.Excel'
+run = 'move-window-to-workspace 5'
+
+[[rules]]
+app-id = 'com.apple.TextEdit'
+run = 'move-window-to-workspace 5'
+
+[[rules]]
+app-id = 'com.apple.Dictionary'
+run = 'move-window-to-workspace 5'
+
+[[rules]]
+app-id = 'com.apple.FontBook'
+run = 'move-window-to-workspace 5'
+
+[[rules]]
+app-id = 'com.apple.freeform'
+run = 'move-window-to-workspace 5'
+
+[[rules]]
+app-id = 'cx.c3.theunarchiver'
+run = 'move-window-to-workspace 5'
+
+# Tools, system utilities.
+[[rules]]
+app-id = 'com.apple.ActivityMonitor'
+run = 'move-window-to-workspace 5'
+
+[[rules]]
+app-id = 'com.apple.DiskUtility'
+run = 'move-window-to-workspace 5'
+
+[[rules]]
+app-id = 'com.apple.Console'
+run = 'move-window-to-workspace 5'
+
+[[rules]]
+app-id = 'com.apple.SystemProfiler'
+run = 'move-window-to-workspace 5'
+
+[[rules]]
+app-id = 'com.apple.AppStore'
+run = 'move-window-to-workspace 5'
+
+[[rules]]
+app-id = 'com.apple.Passwords'
+run = 'move-window-to-workspace 5'
+
+[[rules]]
+app-id = 'com.apple.airport.airportutility'
+run = 'move-window-to-workspace 5'
+
+[[rules]]
+app-id = 'com.apple.audio.AudioMIDISetup'
+run = 'move-window-to-workspace 5'
+
+[[rules]]
+app-id = 'com.apple.ColorSyncUtility'
+run = 'move-window-to-workspace 5'
+
+[[rules]]
+app-id = 'com.apple.DigitalColorMeter'
+run = 'move-window-to-workspace 5'
+
+[[rules]]
+app-id = 'com.apple.BluetoothFileExchange'
+run = 'move-window-to-workspace 5'
+
+[[rules]]
+app-id = 'com.apple.Image_Capture'
+run = 'move-window-to-workspace 5'
+
+# --- workspace 6: Work ------------------------------------------------------
+[[rules]]
+app-id = 'com.tinyspeck.slackmacgap'
+run = 'move-window-to-workspace 6'
+
+[[rules]]
+app-id = 'com.microsoft.teams2'
+run = 'move-window-to-workspace 6'
+
+# --- workspace 7: Chat ------------------------------------------------------
+[[rules]]
+app-id = 'ru.keepcoder.Telegram'
+run = 'move-window-to-workspace 7'
+
+[[rules]]
+app-id = 'com.apple.MobileSMS'
+run = 'move-window-to-workspace 7'
+
+[[rules]]
+app-id = 'com.apple.FaceTime'
+run = 'move-window-to-workspace 7'
+
+[[rules]]
+app-id = 'com.apple.mobilephone'
+run = 'move-window-to-workspace 7'
+
+[[rules]]
+app-id = 'com.apple.AddressBook'
+run = 'move-window-to-workspace 7'
+
+# --- workspace 8: Relax -----------------------------------------------------
+[[rules]]
+app-id = 'com.hnc.Discord'
+run = 'move-window-to-workspace 8'
+
+[[rules]]
+app-id = 'com.spotify.client'
+run = 'move-window-to-workspace 8'
+
+[[rules]]
+app-id = 'com.apple.Music'
+run = 'move-window-to-workspace 8'
+
+[[rules]]
+app-id = 'com.apple.TV'
+run = 'move-window-to-workspace 8'
+
+[[rules]]
+app-id = 'com.apple.podcasts'
+run = 'move-window-to-workspace 8'
+
+[[rules]]
+app-id = 'com.apple.news'
+run = 'move-window-to-workspace 8'
+
+[[rules]]
+app-id = 'com.apple.iBooksX'
+run = 'move-window-to-workspace 8'
+
+[mode.main]
+# FlashSpace's opt+<first letter> workspace keys, letter for letter.
+alt-c = 'workspace 1'           # Code
+alt-b = 'workspace 2'           # Browser
+alt-t = 'workspace 3'           # Terminal
+alt-e = 'workspace 4'           # Email
+alt-g = 'workspace 5'           # Tools
+alt-w = 'workspace 6'           # Work
+alt-m = 'workspace 7'           # Chat
+alt-r = 'workspace 8'           # Relax
+alt-a = 'workspace 9'           # Agents
+
+# FlashSpace's ctrl+opt+cmd+<letter> assign key, now moving the window.
+alt-ctrl-cmd-c = 'move-window-to-workspace 1'
+alt-ctrl-cmd-b = 'move-window-to-workspace 2'
+alt-ctrl-cmd-t = 'move-window-to-workspace 3'
+alt-ctrl-cmd-e = 'move-window-to-workspace 4'
+alt-ctrl-cmd-g = 'move-window-to-workspace 5'
+alt-ctrl-cmd-w = 'move-window-to-workspace 6'
+alt-ctrl-cmd-m = 'move-window-to-workspace 7'
+alt-ctrl-cmd-r = 'move-window-to-workspace 8'
+alt-ctrl-cmd-a = 'move-window-to-workspace 9'
+
+# FlashSpace's ctrl+opt+cmd+hjkl focus keys.
+alt-ctrl-cmd-h = 'focus left'
+alt-ctrl-cmd-j = 'focus down'
+alt-ctrl-cmd-k = 'focus up'
+alt-ctrl-cmd-l = 'focus right'
+
+ctrl-left = 'workspace prev'
+ctrl-right = 'workspace next'
+alt-tab = 'workspace-back-and-forth'   # FlashSpace's opt+tab switcher, without an overlay
+
+alt-h = 'focus left'
+alt-j = 'focus down'
+alt-k = 'focus up'
+alt-l = 'focus right'
+alt-shift-h = 'move left'
+alt-shift-j = 'move down'
+alt-shift-k = 'move up'
+alt-shift-l = 'move right'
+alt-minus = 'resize smart -50'
+alt-equal = 'resize smart +50'
+alt-f = 'fullscreen'
+alt-shift-f = 'layout floating tiling'
+alt-comma = 'layout accordion'
+alt-slash = 'layout tiles'
+alt-shift-n = 'move-window-to-display next'
+alt-shift-semicolon = 'mode service'
+
+[mode.service]
+esc = ['reload-config', 'mode main']
+r = ['flatten-workspace-tree', 'mode main']
+alt-shift-h = ['join-with left', 'mode main']
+alt-shift-j = ['join-with down', 'mode main']
+alt-shift-k = ['join-with up', 'mode main']
+alt-shift-l = ['join-with right', 'mode main']

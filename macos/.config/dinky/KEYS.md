@@ -37,6 +37,7 @@ Coding agents, on the external display next to the work ones:
 | `opt+a` | **A**gents | Amp, Delta, T3 Code, ChatGPT/Codex, Grok Bot, Orca (by name, once installed) |
 
 Floating: Finder, System Settings, dialogs, QEMU and anything that cannot go full screen.
+Floating windows keep whatever frame they have; dinky does not reset it.
 
 ## Other
 
@@ -57,6 +58,22 @@ Floating: Finder, System Settings, dialogs, QEMU and anything that cannot go ful
 
 `opt+letter` swallows the Option-letter characters, as FlashSpace did. Set
 `[modifiers] alt = 'left'` in `dinky.toml` to keep right Option for typing.
+
+## Mouse
+
+| Action | What happens |
+| --- | --- |
+| Drag a tile's edge | Resize it |
+| Drag a tile onto another tile | Swap the two |
+| Drop with `split-trigger` | Split instead of swap (`off` by default) |
+
+Dinky owns the frame of every tiled window, so free mouse positioning does not
+work there: a move is reverted within about three seconds.
+
+Floating windows are different. They sit outside the tiling tree, so dinky leaves
+their frames alone and any app may move or resize them. That is the case for a
+tool such as Moves; it is not installed, because dinky's own drag covers tiled
+windows and the remaining floating windows do not need free positioning.
 
 ## Differences from FlashSpace
 

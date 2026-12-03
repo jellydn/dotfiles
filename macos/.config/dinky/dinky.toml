@@ -176,288 +176,288 @@ run = 'layout floating'
 # --- workspace 1: Code ------------------------------------------------------
 [[rules]]
 app-id = 'com.microsoft.VSCodeInsiders'
-run = 'move-window-to-workspace 1'
+run = 'move-window-to-workspace 1 --follow'
 
 [[rules]]
 app-id = 'dev.zed.Zed-Preview'
-run = 'move-window-to-workspace 1'
+run = 'move-window-to-workspace 1 --follow'
 
 [[rules]]
 app-id = 'com.apple.dt.Xcode'
-run = 'move-window-to-workspace 1'
+run = 'move-window-to-workspace 1 --follow'
 
 [[rules]]
 app-id = 'sh.waku'
-run = 'move-window-to-workspace 1'
+run = 'move-window-to-workspace 1 --follow'
 
 [[rules]]
 app-id = 'dev.nkzw-tech.codiff'
-run = 'move-window-to-workspace 1'
+run = 'move-window-to-workspace 1 --follow'
 
 # --- workspace 9: Agents ----------------------------------------------------
 # Coding agents get their own Space, apart from the editors they drive.
 [[rules]]
 app-id = 'com.ampcode.amp.macos'
-run = 'move-window-to-workspace 9'
+run = 'move-window-to-workspace 9 --follow'
 
 [[rules]]
 app-id = 'com.zed-industries.delta'
-run = 'move-window-to-workspace 9'
+run = 'move-window-to-workspace 9 --follow'
 
 [[rules]]
 app-id = 'com.t3tools.t3code'
-run = 'move-window-to-workspace 9'
+run = 'move-window-to-workspace 9 --follow'
 
 [[rules]]
 app-id = 'com.openai.codex'
-run = 'move-window-to-workspace 9'
+run = 'move-window-to-workspace 9 --follow'
 
 [[rules]]
 app-id = 'com.anysphere.sand'
-run = 'move-window-to-workspace 9'
+run = 'move-window-to-workspace 9 --follow'
 
 # Orca is not installed on this machine yet; match it by name so the rule
 # starts working the day it appears.
 [[rules]]
 app-name = '^Orca$'
-run = 'move-window-to-workspace 9'
+run = 'move-window-to-workspace 9 --follow'
 
 # --- workspace 2: Browser ---------------------------------------------------
 [[rules]]
 app-id = 'com.brave.Browser'
-run = 'move-window-to-workspace 2'
+run = 'move-window-to-workspace 2 --follow'
 
 [[rules]]
 app-id = 'app.zen-browser.zen'
-run = 'move-window-to-workspace 2'
+run = 'move-window-to-workspace 2 --follow'
 
 [[rules]]
 app-id = 'com.google.Chrome'
-run = 'move-window-to-workspace 2'
+run = 'move-window-to-workspace 2 --follow'
 
 [[rules]]
 app-id = 'com.apple.Safari'
-run = 'move-window-to-workspace 2'
+run = 'move-window-to-workspace 2 --follow'
 
 [[rules]]
 app-id = 'org.ladybird.Ladybird'
-run = 'move-window-to-workspace 2'
+run = 'move-window-to-workspace 2 --follow'
 
 # --- workspace 3: Terminal --------------------------------------------------
 [[rules]]
 app-id = 'org.alacritty'
-run = 'move-window-to-workspace 3'
+run = 'move-window-to-workspace 3 --follow'
 
 [[rules]]
 app-id = 'com.mitchellh.ghostty'
-run = 'move-window-to-workspace 3'
+run = 'move-window-to-workspace 3 --follow'
 
 [[rules]]
 app-id = 'com.termius-dmg.mac'
-run = 'move-window-to-workspace 3'
+run = 'move-window-to-workspace 3 --follow'
 
 [[rules]]
 app-id = 'com.superlogical.rex'
-run = 'move-window-to-workspace 3'
+run = 'move-window-to-workspace 3 --follow'
 
 [[rules]]
 app-id = 'com.apple.Terminal'
-run = 'move-window-to-workspace 3'
+run = 'move-window-to-workspace 3 --follow'
 
 # --- workspace 4: Email -----------------------------------------------------
 [[rules]]
 app-id = 'io.canarymail.mac'
-run = 'move-window-to-workspace 4'
+run = 'move-window-to-workspace 4 --follow'
 
 [[rules]]
 app-id = 'com.apple.mail'
-run = 'move-window-to-workspace 4'
+run = 'move-window-to-workspace 4 --follow'
 
 # --- workspace 5: Tools -----------------------------------------------------
 [[rules]]
 app-id = 'dev.kiri.app'
-run = 'move-window-to-workspace 5'
+run = 'move-window-to-workspace 5 --follow'
 
 [[rules]]
 app-id = 'com.apple.Notes'
-run = 'move-window-to-workspace 5'
+run = 'move-window-to-workspace 5 --follow'
 
 [[rules]]
 app-id = 'com.navicat.NavicatPremiumLite'
-run = 'move-window-to-workspace 5'
+run = 'move-window-to-workspace 5 --follow'
 
 [[rules]]
 app-id = 'com.openai.chat'
-run = 'move-window-to-workspace 5'
+run = 'move-window-to-workspace 5 --follow'
 
 [[rules]]
 app-id = 'today.vial'
-run = 'move-window-to-workspace 5'
+run = 'move-window-to-workspace 5 --follow'
 
 [[rules]]
 app-id = 'org.pqrs.Karabiner-Elements.Settings'
-run = 'move-window-to-workspace 5'
+run = 'move-window-to-workspace 5 --follow'
 
 [[rules]]
 app-id = 'com.apple.Preview'
-run = 'move-window-to-workspace 5'
+run = 'move-window-to-workspace 5 --follow'
 
 [[rules]]
 app-id = 'com.microsoft.Headlamp'
-run = 'move-window-to-workspace 5'
+run = 'move-window-to-workspace 5 --follow'
 
 [[rules]]
 app-id = 'com.nicoverbruggen.phpmon'
-run = 'move-window-to-workspace 5'
+run = 'move-window-to-workspace 5 --follow'
 
 [[rules]]
 app-id = 'org.filezilla-project.filezilla'
-run = 'move-window-to-workspace 5'
+run = 'move-window-to-workspace 5 --follow'
 
 [[rules]]
 app-id = 'com.apple.iCal'
-run = 'move-window-to-workspace 5'
+run = 'move-window-to-workspace 5 --follow'
 
 [[rules]]
 app-id = 'com.apple.reminders'
-run = 'move-window-to-workspace 5'
+run = 'move-window-to-workspace 5 --follow'
 
 # Tools, office and documents.
 [[rules]]
 app-id = 'org.libreoffice.script'
-run = 'move-window-to-workspace 5'
+run = 'move-window-to-workspace 5 --follow'
 
 [[rules]]
 app-id = 'com.microsoft.Excel'
-run = 'move-window-to-workspace 5'
+run = 'move-window-to-workspace 5 --follow'
 
 [[rules]]
 app-id = 'com.apple.TextEdit'
-run = 'move-window-to-workspace 5'
+run = 'move-window-to-workspace 5 --follow'
 
 [[rules]]
 app-id = 'com.apple.Dictionary'
-run = 'move-window-to-workspace 5'
+run = 'move-window-to-workspace 5 --follow'
 
 [[rules]]
 app-id = 'com.apple.FontBook'
-run = 'move-window-to-workspace 5'
+run = 'move-window-to-workspace 5 --follow'
 
 [[rules]]
 app-id = 'com.apple.freeform'
-run = 'move-window-to-workspace 5'
+run = 'move-window-to-workspace 5 --follow'
 
 [[rules]]
 app-id = 'cx.c3.theunarchiver'
-run = 'move-window-to-workspace 5'
+run = 'move-window-to-workspace 5 --follow'
 
 # Tools, system utilities.
 [[rules]]
 app-id = 'com.apple.ActivityMonitor'
-run = 'move-window-to-workspace 5'
+run = 'move-window-to-workspace 5 --follow'
 
 [[rules]]
 app-id = 'com.apple.DiskUtility'
-run = 'move-window-to-workspace 5'
+run = 'move-window-to-workspace 5 --follow'
 
 [[rules]]
 app-id = 'com.apple.Console'
-run = 'move-window-to-workspace 5'
+run = 'move-window-to-workspace 5 --follow'
 
 [[rules]]
 app-id = 'com.apple.SystemProfiler'
-run = 'move-window-to-workspace 5'
+run = 'move-window-to-workspace 5 --follow'
 
 [[rules]]
 app-id = 'com.apple.AppStore'
-run = 'move-window-to-workspace 5'
+run = 'move-window-to-workspace 5 --follow'
 
 [[rules]]
 app-id = 'com.apple.Passwords'
-run = 'move-window-to-workspace 5'
+run = 'move-window-to-workspace 5 --follow'
 
 [[rules]]
 app-id = 'com.apple.airport.airportutility'
-run = 'move-window-to-workspace 5'
+run = 'move-window-to-workspace 5 --follow'
 
 [[rules]]
 app-id = 'com.apple.audio.AudioMIDISetup'
-run = 'move-window-to-workspace 5'
+run = 'move-window-to-workspace 5 --follow'
 
 [[rules]]
 app-id = 'com.apple.ColorSyncUtility'
-run = 'move-window-to-workspace 5'
+run = 'move-window-to-workspace 5 --follow'
 
 [[rules]]
 app-id = 'com.apple.DigitalColorMeter'
-run = 'move-window-to-workspace 5'
+run = 'move-window-to-workspace 5 --follow'
 
 [[rules]]
 app-id = 'com.apple.BluetoothFileExchange'
-run = 'move-window-to-workspace 5'
+run = 'move-window-to-workspace 5 --follow'
 
 [[rules]]
 app-id = 'com.apple.Image_Capture'
-run = 'move-window-to-workspace 5'
+run = 'move-window-to-workspace 5 --follow'
 
 # --- workspace 6: Work ------------------------------------------------------
 [[rules]]
 app-id = 'com.tinyspeck.slackmacgap'
-run = 'move-window-to-workspace 6'
+run = 'move-window-to-workspace 6 --follow'
 
 [[rules]]
 app-id = 'com.microsoft.teams2'
-run = 'move-window-to-workspace 6'
+run = 'move-window-to-workspace 6 --follow'
 
 # --- workspace 7: Chat ------------------------------------------------------
 [[rules]]
 app-id = 'ru.keepcoder.Telegram'
-run = 'move-window-to-workspace 7'
+run = 'move-window-to-workspace 7 --follow'
 
 [[rules]]
 app-id = 'com.apple.MobileSMS'
-run = 'move-window-to-workspace 7'
+run = 'move-window-to-workspace 7 --follow'
 
 [[rules]]
 app-id = 'com.apple.FaceTime'
-run = 'move-window-to-workspace 7'
+run = 'move-window-to-workspace 7 --follow'
 
 [[rules]]
 app-id = 'com.apple.mobilephone'
-run = 'move-window-to-workspace 7'
+run = 'move-window-to-workspace 7 --follow'
 
 [[rules]]
 app-id = 'com.apple.AddressBook'
-run = 'move-window-to-workspace 7'
+run = 'move-window-to-workspace 7 --follow'
 
 # --- workspace 8: Relax -----------------------------------------------------
 [[rules]]
 app-id = 'com.hnc.Discord'
-run = 'move-window-to-workspace 8'
+run = 'move-window-to-workspace 8 --follow'
 
 [[rules]]
 app-id = 'com.spotify.client'
-run = 'move-window-to-workspace 8'
+run = 'move-window-to-workspace 8 --follow'
 
 [[rules]]
 app-id = 'com.apple.Music'
-run = 'move-window-to-workspace 8'
+run = 'move-window-to-workspace 8 --follow'
 
 [[rules]]
 app-id = 'com.apple.TV'
-run = 'move-window-to-workspace 8'
+run = 'move-window-to-workspace 8 --follow'
 
 [[rules]]
 app-id = 'com.apple.podcasts'
-run = 'move-window-to-workspace 8'
+run = 'move-window-to-workspace 8 --follow'
 
 [[rules]]
 app-id = 'com.apple.news'
-run = 'move-window-to-workspace 8'
+run = 'move-window-to-workspace 8 --follow'
 
 [[rules]]
 app-id = 'com.apple.iBooksX'
-run = 'move-window-to-workspace 8'
+run = 'move-window-to-workspace 8 --follow'
 
 [mode.main]
 # FlashSpace's opt+<first letter> workspace keys, letter for letter.

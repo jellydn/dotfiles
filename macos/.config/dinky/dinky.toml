@@ -236,6 +236,10 @@ app-id = 'com.google.Chrome'
 run = 'move-window-to-workspace 2 --follow'
 
 [[rules]]
+app-id = 'com.google.Chrome.canary'
+run = 'move-window-to-workspace 2 --follow'
+
+[[rules]]
 app-id = 'com.apple.Safari'
 run = 'move-window-to-workspace 2 --follow'
 

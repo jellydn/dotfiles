@@ -173,6 +173,7 @@ dotfiles/
 │   │   ├── tmux/       # Tmux local overrides
 │   │   ├── tuna/       # Tuna launcher (config.toml, prompts)
 │   │   └── zed/        # Zed local overrides
+│   ├── mailspring/     # Mailspring Kanagawa theme package (mise-linked, not stowed)
 │   └── yabai.sh        # Yabai helper script
 ├── windows/            # Windows 11 native setup
 │   ├── setup.ps1       # Safe, repeatable PowerShell/WinGet bootstrap
@@ -332,6 +333,7 @@ stow -D common
 - [Tuna](https://tunaformac.com/) - New, modern launcher for macOS
 - [Kiri](https://runkiri.com/) - Fast Docker-compatible container runtime for Mac, Windows, and Linux
 - [ZapFast](https://github.com/crmne/zapfast) - Fast, native WhatsApp client for macOS, Linux, and Windows
+- [Mailspring](https://getmailspring.com/) - Mail client (install manually from getmailspring.com; custom Kanagawa Wave theme in [`macos/mailspring/`](macos/mailspring/README.md), linked by mise bootstrap)
 - [Vicinae](https://github.com/vicinae/vicinae) - Keyboard-driven launcher for Linux
 - [Marta](https://marta.sh/) - File manager
 - [BetterDisplay](https://github.com/waydabber/BetterDisplay) - Unlock your displays on Mac
@@ -595,17 +597,17 @@ The backup process protects these configurations:
 
 Nine native Spaces, Option + first letter. Full cheat sheet: [`macos/.config/dinky/KEYS.md`](macos/.config/dinky/KEYS.md)
 
-| `opt+` | Workspace | Display |
-| --- | --- | --- |
-| `c` | **C**ode | External |
-| `b` | **B**rowser | External |
-| `t` | **T**erminal | External |
-| `e` | **E**mail | External |
-| `g` | Tools (**g**ear) | External |
-| `w` | **W**ork | Laptop |
-| `m` | Chat (**m**essages) | Laptop |
-| `r` | **R**elax | Laptop |
-| `a` | **A**gents | External |
+| `opt+` | Workspace           | Display  |
+| ------ | ------------------- | -------- |
+| `c`    | **C**ode            | External |
+| `b`    | **B**rowser         | External |
+| `t`    | **T**erminal        | External |
+| `e`    | **E**mail           | External |
+| `g`    | Tools (**g**ear)    | External |
+| `w`    | **W**ork            | Laptop   |
+| `m`    | Chat (**m**essages) | Laptop   |
+| `r`    | **R**elax           | Laptop   |
+| `a`    | **A**gents          | External |
 
 `ctrl+opt+cmd+letter` moves the front window to that workspace · `ctrl+opt+cmd+hjkl` or `opt+ctrl+arrows` focus · `opt+tab` back to the previous workspace · `ctrl+←/→` previous and next · `opt+,` accordion · `opt+/` tiles.
 
@@ -615,16 +617,16 @@ A new window lands on its workspace's Space by rule, from the 68 app rules in `m
 
 Hyper = `ctrl+opt+cmd+shift` (Right-Cmd). Full cheat sheet: [`macos/.config/tuna/KEYS.md`](macos/.config/tuna/KEYS.md)
 
-| Key | Mode |
-| --- | --- |
-| `cmd+space` | Fuzzy search |
-| `opt+space` | Text |
-| `hyper+space` | Talk (dictate) |
-| hold Right-Cmd / double-tap Left-Cmd | Combo |
+| Key                                  | Mode           |
+| ------------------------------------ | -------------- |
+| `cmd+space`                          | Fuzzy search   |
+| `opt+space`                          | Text           |
+| `hyper+space`                        | Talk (dictate) |
+| hold Right-Cmd / double-tap Left-Cmd | Combo          |
 
 Combo first letters: `e` Zen · `t` terminal · `f` Finder · `m` Mail · `n` Notes · `d` Downloads · `h` Home
 
-Hyper first letters: `a` Amp · `b` Brave · `c` T3 Code · `d` Kiri · `e` Zen · `g` ChatGPT · `k` Activity Monitor · `m` Canary Mail · `o` Oak · `r` Spotify · `s` Slack · `t` Teams · `w` Rex · `z` Delta · `return` Alacritty · `tab` Ghostty · `p` the dinky config folder · `u` reload the dinky config
+Hyper first letters: `a` Amp · `b` Brave · `c` T3 Code · `d` Kiri · `e` Zen · `g` ChatGPT · `k` Activity Monitor · `m` Mailspring · `o` Oak · `r` Spotify · `s` Slack · `t` Teams · `w` Rex · `z` Delta · `return` Alacritty · `tab` Ghostty · `p` the dinky config folder · `u` reload the dinky config
 
 ### Poof (snippets)
 
@@ -640,15 +642,15 @@ Ghostty, Kitty, Foot, and Alacritty share one keymap. Full cheat sheet: [`docs/t
 
 Linux uses `Ctrl+Shift+letter`. macOS uses `Cmd+letter`. `Ctrl+-` is always Neovim.
 
-| Letter | Remember | Action |
-| --- | --- | --- |
-| `-` | toggle | Neovim terminal (`Ctrl+-` only — never font size) |
-| `c` `v` | **c**opy / paste | Clipboard |
-| `n` | **n**ew | New window |
-| `f` | **f**ind | Search |
-| `l` | **l**ist files | `cmdk -s` (recursive file picker) |
-| `,` | config | Reload (not Alacritty) |
-| `=` `-` | size | Font: `Cmd+=/-` or `Ctrl+Shift+=/-` |
+| Letter  | Remember         | Action                                            |
+| ------- | ---------------- | ------------------------------------------------- |
+| `-`     | toggle           | Neovim terminal (`Ctrl+-` only — never font size) |
+| `c` `v` | **c**opy / paste | Clipboard                                         |
+| `n`     | **n**ew          | New window                                        |
+| `f`     | **f**ind         | Search                                            |
+| `l`     | **l**ist files   | `cmdk -s` (recursive file picker)                 |
+| `,`     | config           | Reload (not Alacritty)                            |
+| `=` `-` | size             | Font: `Cmd+=/-` or `Ctrl+Shift+=/-`               |
 
 Kanagawa Wave theme. Fish with Pure prompt (Zsh available).
 

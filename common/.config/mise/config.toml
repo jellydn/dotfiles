@@ -72,6 +72,8 @@ k9s = "latest"
 mr-boxington = { version = "latest", workflow = "release.yml@refs/heads/main" }
 android-sdk = "latest"
 maestro = "latest"
+foundry = "1.8.7"
+cargo-nextest = "latest"
 
 [settings]
 auto_install = true

@@ -23,7 +23,7 @@ fullscreen-width = 1.0          # share of the width a fullscreen window, or a w
 [follow-app-activation]
 enabled = true
 exclude-apps = [
-  'io.canarymail.mac',          # Canary Mail
+  'com.mailspring.mailspring',  # Mailspring
   'com.apple.mail',             # Mail
   'com.tinyspeck.slackmacgap',  # Slack
   'com.microsoft.teams2',       # Teams
@@ -270,7 +270,7 @@ run = 'move-window-to-workspace 3 --follow'
 
 # --- workspace 4: Email -----------------------------------------------------
 [[rules]]
-app-id = 'io.canarymail.mac'
+app-id = 'com.mailspring.mailspring'
 run = 'move-window-to-workspace 4 --follow'
 
 [[rules]]

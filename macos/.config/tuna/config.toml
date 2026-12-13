@@ -15,12 +15,6 @@ sortOrders = []
         kind = 'none'
 
     [[catalogs.globalScopes]]
-    catalogIdentifier = 'tuna.effects'
-
-        [catalogs.globalScopes.scope]
-        kind = 'none'
-
-    [[catalogs.globalScopes]]
     catalogIdentifier = 'tuna.emoji'
 
         [catalogs.globalScopes.scope]
@@ -70,7 +64,7 @@ key = 'f'
         type = 'savedCommand'
 
 [[comboMode.bindings]]
-iconPath = '/Applications/Canary Mail.app'
+iconPath = '/Applications/Mailspring.app'
 key = 'm'
 label = 'Mail'
 
@@ -81,7 +75,7 @@ label = 'Mail'
         actionIdentifier = 'tuna.common-actions/open'
         behavior = 'run'
         presentation = 'automatic'
-        subjectIdentifiers = [ 'tuna.applications//Applications/Canary Mail.app' ]
+        subjectIdentifiers = [ 'tuna.applications//Applications/Mailspring.app' ]
         type = 'savedCommand'
 
 [[comboMode.bindings]]
@@ -168,6 +162,20 @@ id = '0EBC3701-8AE3-4270-92FC-4000A3D5BF98'
     carbonModifiers = 6912
 
 [[hotkeys.custom]]
+id = '2F04572D-FC5E-4B17-A9A1-A48B82B115EE'
+
+    [hotkeys.custom.command]
+    actionIdentifier = 'tuna.common-actions/open'
+    behavior = 'run'
+    presentation = 'automatic'
+    subjectIdentifiers = [ 'tuna.applications//Applications/Claude Duet.app' ]
+    type = 'savedCommand'
+
+    [hotkeys.custom.shortcut]
+    carbonKeyCode = 2
+    carbonModifiers = 6912
+
+[[hotkeys.custom]]
 id = '37270752-62F9-477B-B062-4ADE05912529'
 
     [hotkeys.custom.command]
@@ -206,7 +214,7 @@ id = '4E9D42E8-EEB7-46C9-981B-6015A8E871CB'
     type = 'savedCommand'
 
     [hotkeys.custom.shortcut]
-    carbonKeyCode = 2
+    carbonKeyCode = 40
     carbonModifiers = 6912
 
 [[hotkeys.custom]]
@@ -230,7 +238,7 @@ id = '5DDF9320-7FA0-445D-9069-85E6B23F65C0'
     actionIdentifier = 'tuna.common-actions/open'
     behavior = 'run'
     presentation = 'automatic'
-    subjectIdentifiers = [ 'tuna.applications//Applications/T3 Code (Beta).app' ]
+    subjectIdentifiers = [ 'tuna.applications//Applications/Google Chrome Canary.app' ]
     type = 'savedCommand'
 
     [hotkeys.custom.shortcut]
@@ -300,7 +308,7 @@ id = 'C049EA6E-AD3A-4D67-A495-45C035DFDA10'
     actionIdentifier = 'tuna.common-actions/open'
     behavior = 'run'
     presentation = 'automatic'
-    subjectIdentifiers = [ 'tuna.applications//Applications/Canary Mail.app' ]
+    subjectIdentifiers = [ 'tuna.applications//Applications/Mailspring.app' ]
     type = 'savedCommand'
 
     [hotkeys.custom.shortcut]
@@ -319,6 +327,34 @@ id = 'C64AFE07-0DDC-4A22-99E8-C193AE9AF4BF'
 
     [hotkeys.custom.shortcut]
     carbonKeyCode = 13
+    carbonModifiers = 6912
+
+[[hotkeys.custom]]
+id = 'D1AE195F-8819-43F5-93B2-D95A6AD59F70'
+
+    [hotkeys.custom.command]
+    actionIdentifier = 'tuna.common-actions/run-text-as-shell-command'
+    behavior = 'run'
+    presentation = 'hidden'
+    subjectIdentifiers = [ 'text:/usr/bin/open /Users/huynhdung/.config/dinky' ]
+    type = 'savedCommand'
+
+    [hotkeys.custom.shortcut]
+    carbonKeyCode = 35
+    carbonModifiers = 6912
+
+[[hotkeys.custom]]
+id = 'D97B4376-7A84-454E-A998-FB086B0AC967'
+
+    [hotkeys.custom.command]
+    actionIdentifier = 'tuna.common-actions/run-text-as-shell-command'
+    behavior = 'run'
+    presentation = 'hidden'
+    subjectIdentifiers = [ 'text:/opt/homebrew/bin/dinky reload-config' ]
+    type = 'savedCommand'
+
+    [hotkeys.custom.shortcut]
+    carbonKeyCode = 32
     carbonModifiers = 6912
 
 [[hotkeys.custom]]
@@ -361,34 +397,6 @@ id = 'F4C8320A-5439-4255-8573-58714E9C9DF2'
 
     [hotkeys.custom.shortcut]
     carbonKeyCode = 48
-    carbonModifiers = 6912
-
-[[hotkeys.custom]]
-id = 'd1ae195f-8819-43f5-93b2-d95a6ad59f70'
-
-    [hotkeys.custom.command]
-    actionIdentifier = 'tuna.common-actions/run-text-as-shell-command'
-    behavior = 'run'
-    presentation = 'hidden'
-    subjectIdentifiers = [ 'text:/usr/bin/open /Users/huynhdung/.config/dinky' ]
-    type = 'savedCommand'
-
-    [hotkeys.custom.shortcut]
-    carbonKeyCode = 35
-    carbonModifiers = 6912
-
-[[hotkeys.custom]]
-id = 'd97b4376-7a84-454e-a998-fb086b0ac967'
-
-    [hotkeys.custom.command]
-    actionIdentifier = 'tuna.common-actions/run-text-as-shell-command'
-    behavior = 'run'
-    presentation = 'hidden'
-    subjectIdentifiers = [ 'text:/opt/homebrew/bin/dinky reload-config' ]
-    type = 'savedCommand'
-
-    [hotkeys.custom.shortcut]
-    carbonKeyCode = 32
     carbonModifiers = 6912
 
 [settings]

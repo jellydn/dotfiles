@@ -1,0 +1,110 @@
+// Kanagawa Wave theme for Mailspring.
+// Palette: common/.config/ghostty/themes/kanagawa-wave and
+// common/.config/tmux/tmux.conf (Kanagawa colors from rebelot/kanagawa.nvim).
+// Structure mirrors the built-in ui-dark theme: import the shared base
+// variables, then override colors only.
+@import 'base/ui-variables';
+
+@gray-base: #ffffff;
+@gray-darker: darken(@gray-base, 13.5%);
+@gray-dark: darken(@gray-base, 20%);
+@gray: darken(@gray-base, 33.5%);
+@gray-light: darken(@gray-base, 46.7%);
+@gray-lighter: darken(@gray-base, 92.5%);
+@white: #0a0a0a;
+
+@accent-primary: #7fb4ca;
+// @accent-primary-dark falls through to base/ui-variables.less, which derives
+// it from @accent-primary via color-mix (10% darker).
+
+@background-primary: #1f1f28;
+@background-off-primary: #1f1f28;
+@background-secondary: #16161d;
+@background-tertiary: #727169;
+
+@border-color-primary: lighten(@background-primary, 10%);
+@border-color-secondary: lighten(@background-secondary, 10%);
+@border-color-tertiary: lighten(@background-tertiary, 10%);
+@border-color-divider: @border-color-secondary;
+
+@text-color: #dcd7ba;
+@text-color-subtle: fadeout(@text-color, 20%);
+@text-color-very-subtle: fadeout(@text-color, 40%);
+@text-color-inverse: #1f1f28;
+@text-color-inverse-subtle: fadeout(@text-color-inverse, 20%);
+@text-color-inverse-very-subtle: fadeout(@text-color-inverse, 50%);
+@text-color-heading: #dcd7ba;
+@component-active-bg: @text-color;
+
+@text-color-link: @accent-primary;
+@text-color-link-hover: @accent-primary-dark;
+@text-color-link-active: @accent-primary-dark;
+
+@btn-default-bg-color: lighten(@background-primary, 5%);
+@btn-border-color: fadeout(@text-color, 65%);
+@dropdown-default-bg-color: #2a2a37;
+
+@input-bg: #2a2a37;
+@input-border: @border-color-divider;
+
+@list-bg: lighten(@background-primary, 5%);
+@list-border: #2a2a37;
+@list-selected-color: @text-color-inverse;
+@list-focused-color: @text-color;
+
+@toolbar-background-color: #16161d;
+@panel-background-color: #16161d;
+
+.thread-icon:not(.thread-icon-unread):not(.thread-icon-star) {
+  filter: invert(100%);
+}
+img.content-dark {
+  filter: invert(100%);
+}
+img.content-light {
+  filter: invert(100%);
+}
+
+.mail-label {
+  filter: contrast(110%) brightness(85%);
+}
+
+#message-list .message-item-wrap .message-item-white-wrap {
+  box-shadow: 0 0 0.5px rgba(255, 255, 255, 0.18), 0 1px 1.5px rgba(255, 255, 255, 0.08);
+}
+
+.thread-list .list-item:not(.unread):not(.selected):not(.focused) {
+  color: #c8c093;
+}
+
+.thread-list .list-item.thread-list-reminder-item {
+  background-color: #2d4f67;
+
+  &.unread {
+    background-color: #2d4f67;
+    &:not(.focused):not(.selected) {
+      background-color: #2d4f67;
+    }
+  }
+}
+
+.send-reminders-header {
+  color: #c8c093;
+  background: #2d4f67;
+  border-bottom: 1px solid #2d4f67;
+}
+
+.sheet-toolbar {
+  box-shadow: none;
+  border-bottom: none;
+}
+.sheet-toolbar-container {
+  background: @panel-background-color;
+}
+body.is-blurred .sheet-toolbar-container {
+  background: #16161d;
+}
+// macOS keeps the flat toolbar color when the window is blurred.
+body.platform-darwin.is-blurred .sheet-toolbar-container {
+  background: @panel-background-color;
+}

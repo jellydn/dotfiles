@@ -13,6 +13,7 @@ docs/
 *.gif
 bg-images
 themes
+mailspring
 node_modules
 .config/cspell.json
 .config/cspell-tool.txt

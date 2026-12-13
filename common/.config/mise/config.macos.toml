@@ -23,6 +23,8 @@
 "~/Library/Application Support/Code/User/settings.json" = { source = "../Code/User/settings.json", mode = "symlink" }
 "~/Library/Application Support/Code/User/keybindings.json" = { source = "../Code/User/keybindings.json", mode = "symlink" }
 "~/Library/Application Support/Code/User/snippets" = { source = "../Code/User/snippets", mode = "symlink" }
+# Mailspring user themes live in its config dir packages/, not ~/.config.
+"~/Library/Application Support/Mailspring/packages/theme-kanagawa-wave" = { source = "../macos-home/mailspring/packages/theme-kanagawa-wave", mode = "symlink" }
 
 [bootstrap.user]
 login_shell = "/opt/homebrew/bin/fish"
@@ -102,6 +104,10 @@ adopt = true
 "brew-cask:jellydn/retone/retone" = "latest"
 "brew-cask:jellydn/tap/folderlens" = "latest"
 "brew-cask:libreoffice" = "latest"
+# mailspring left out on purpose: the Homebrew cask lags (1.26.2) behind the
+# direct install from getmailspring.com (2.0.x), and mise would replace the
+# newer app with the cask build. Install Mailspring manually; bootstrap only
+# links its custom theme (see [dotfiles] above and macos/mailspring/README.md).
 "brew-cask:nkzw-tech/tap/codiff" = "latest"
 "brew-cask:pearcleaner" = "latest"
 "brew-cask:steipete/tap/codexbar" = "latest"

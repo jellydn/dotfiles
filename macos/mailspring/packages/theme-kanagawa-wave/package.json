@@ -1,0 +1,12 @@
+{
+  "name": "theme-kanagawa-wave",
+  "displayName": "Kanagawa Wave",
+  "theme": "ui",
+  "version": "0.1.0",
+  "description": "Kanagawa Wave dark theme for Mailspring, matching the Ghostty/tmux/Alacritty palette in this repo",
+  "license": "GPL-3.0",
+  "engines": {
+    "mailspring": "*"
+  },
+  "private": true
+}

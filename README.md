@@ -162,6 +162,7 @@ dotfiles/
 │   ├── .zshrc          # Zsh configuration
 │   ├── .config/
 │   │   ├── fish/       # Fish local overrides
+│   │   ├── bettercmdtab/ # BetterCmdTab Cmd+Tab switcher (config.json)
 │   │   ├── dinky/      # Dinky tiling window manager (native Spaces)
 │   │   ├── flashspace/ # FlashSpace workspace manager (deprecated, see dinky)
 │   │   ├── karabiner/  # Keyboard customization
@@ -316,6 +317,7 @@ stow -D common
 - [hunk](https://github.com/jaredallard/hunk) - Blazing-fast git pager in Go
 - [dinky](https://github.com/mikker/dinky) - Tiling on native macOS Spaces, with an accordion and a scrolling layout
 - [Poof](https://github.com/mikker/Poof) - Text snippet expander driven by TOML in this repo
+- [BetterCmdTab](https://bettercmdtab.app/) - Cmd+Tab replacement with live window previews and a versioned JSON config
 - [SketchyBar](https://felixkratz.github.io/SketchyBar/) - Highly customizable macOS status bar
 - [karabiner-elements](https://karabiner-elements.pqrs.org) - Powerful keyboard customizer for macOS
 - [leader-key](https://github.com/mikker/LeaderKey.app) - Faster than your launcher
@@ -635,6 +637,12 @@ Type a trigger, get text, anywhere. Config: [`macos/.config/poof/`](macos/.confi
 Two semicolons, so no trigger can be reached by accident in Vim's normal mode: `;;sig` · `;;date` · `;;gst` · `;;mail`. 65 triggers: 62 across five files (email, chat, text, dev, shell), one in Poof's own sample file, and three contact details in `snippets/local.toml`, which git ignores because this repository is public.
 
 Poof needs Accessibility, and after editing many files at once use **Reload Snippets** in its menu: the watcher can keep the old triggers in memory.
+
+### BetterCmdTab (app switcher)
+
+Cmd+Tab replacement: every window gets its own entry, with fuzzy search, browser-tab drill-in and live previews. Config: [`macos/.config/bettercmdtab/config.json`](macos/.config/bettercmdtab/config.json), symlinked as `~/.config/bettercmdtab` — live two-way sync, so changes in the app are written back to this repo file (the generated `schema.json` beside it is gitignored).
+
+BetterCmdTab needs Accessibility (System Settings → Privacy & Security → Accessibility), without which the switcher does not boot; browser tabs additionally need Automation consent per browser. It is a menu-bar app with no Dock icon: launch it from `/Applications` after bootstrap. Full key reference: [bettercmdtab.app/docs](https://bettercmdtab.app/docs/configuration).
 
 ### Terminal keys
 

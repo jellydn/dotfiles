@@ -18,6 +18,7 @@
 "~/.config/tuna" = { source = "../macos-home/.config/tuna", mode = "symlink" }
 "~/.config/dinky" = { source = "../macos-home/.config/dinky", mode = "symlink" }
 "~/.config/poof" = { source = "../macos-home/.config/poof", mode = "symlink" }
+"~/.config/bettercmdtab" = { source = "../macos-home/.config/bettercmdtab", mode = "symlink" }
 
 # VS Code does not use XDG paths on macOS.
 "~/Library/Application Support/Code/User/settings.json" = { source = "../Code/User/settings.json", mode = "symlink" }
@@ -99,6 +100,7 @@ adopt = true
 "brew-cask:anomalyco/tap/hex" = "latest"
 "brew-cask:azure-cli" = "latest"
 "brew-cask:basictex" = "latest"
+"brew-cask:bettercmdtab" = "latest"
 "brew-cask:ghostty" = "latest"
 "brew-cask:jellydn/oak/oak" = "latest"
 "brew-cask:jellydn/retone/retone" = "latest"

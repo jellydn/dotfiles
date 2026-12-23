@@ -1,0 +1,20 @@
+{
+  "$schema" : "schema.json",
+  "appExceptions" : [
+    {
+      "bundleID" : "com.apple.finder",
+      "hide" : "whenNoWindows",
+      "ignore" : "never"
+    }
+  ],
+  "experimentalInstantSpaceSwitch" : false,
+  "experimentalLivePreviews" : false,
+  "hideMenuBarIcon" : true,
+  "instantSpaceSwitch" : false,
+  "layoutMode" : "windowPreview",
+  "livePreviews" : false,
+  "nextScopedShortcutID" : 0,
+  "scopedShortcutList" : [
+
+  ]
+}

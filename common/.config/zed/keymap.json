@@ -39,8 +39,6 @@
 			"space t w": "editor::ToggleSoftWrap",
 			// Toggle terminal (nvim `<leader>ft`)
 			"space f t": "terminal_panel::ToggleFocus",
-			// Chat with AI — inline assists (editor buffer)
-			"space a i": "assistant::InlineAssist",
 			// Agent panel (chat panel)
 			"space a c": "agent::ToggleFocus",
 			"space a n": "agent::NewThread",

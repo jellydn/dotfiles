@@ -69,37 +69,37 @@ main() {
 	check_npm
 
 	local -a pi_tools=(
-		"@ff-labs/pi-fff:0.11.0"
+		"@ff-labs/pi-fff:0.12.1"
 		"@juicesharp/rpiv-advisor:2.16.0"
 		"@juicesharp/rpiv-ask-user-question:2.16.0"
-		"@plannotator/pi-extension:0.29.29"
+		"@plannotator/pi-extension:0.29.52"
 		"@yofriadi/pi-antigravity-oauth:0.3.0"
 		"pi-annotate:0.5.2"
-		"pi-btw:0.9.1"
+		"pi-btw:0.11.1"
 		"pi-code-previews:0.1.36"
-		"pi-codex-goal:0.7.20"
-		"pi-cursor-sdk:0.5.54"
+		"pi-codex-goal:0.7.26"
+		"pi-cursor-sdk:0.5.71"
 		"pi-dynamic-workflows:1.0.1"
 		"pi-footer:0.5.1"
 		"pi-manage-todo-list:0.4.0"
 		"pi-mcp-adapter:7.0.1"
 		"pi-simplify:0.2.3"
-		"pi-subagents:0.90.0"
+		"pi-subagents:0.91.0"
 		"pi-tps-meter:3.0.4"
-		"pi-web-access:0.48.0"
+		"pi-web-access:0.49.0"
 	)
 
 	local -a agents=(
-		"@agentmemory/agentmemory:0.9.35"
-		"@alibaba-group/open-code-review:1.14.11"
-		"@github/copilot:1.0.124"
-		"@deepseek-ai/dsh:0.2.2-rc.5"
+		"@agentmemory/agentmemory:0.9.39"
+		"@alibaba-group/open-code-review:1.15.0"
+		"@github/copilot:1.0.129"
+		"@deepseek-ai/dsh:0.3.0-rc.4"
 		"@kaitranntt/ccs:8.11.1"
-		"@openai/codex:0.177.1"
-		"@rama_nigg/open-cursor:2.5.19"
-		"@xai-official/grok:1.0.106"
-		"agent-browser:0.45.0"
-		"command-code:1.96.1"
+		"@openai/codex:0.180.0"
+		"@rama_nigg/open-cursor:2.6.0"
+		"@xai-official/grok:1.0.116"
+		"agent-browser:0.45.1"
+		"command-code:1.100.1"
 	)
 
 	local -a lang_servers=(
@@ -107,7 +107,7 @@ main() {
 		"@vtsls/language-server:0.3.0"
 		"basedpyright:1.40.2"
 		"typescript-language-server:6.1.0"
-		"typescript:7.0.2"
+		"typescript:7.1.2"
 		"vscode-langservers-extracted:4.10.0"
 	)
 
@@ -115,24 +115,24 @@ main() {
 		"@fsouza/prettierd:0.29.0"
 		"cspell:10.7.0"
 		"eslint_d:15.1.1"
-		"oxfmt:0.82.0"
-		"oxlint:1.97.0"
-		"prettier:3.10.2"
+		"oxfmt:0.84.0"
+		"oxlint:1.99.0"
+		"prettier:3.10.3"
 		"rustywind:0.29.0"
 	)
 
 	local -a tooling=(
-		"@antfu/ni:30.6.0"
+		"@antfu/ni:30.7.0"
 		"@mermaid-js/mermaid-cli:12.2.0"
 		"@native-sdk/cli:0.11.1"
 		"@tobilu/qmd:2.9.0"
 		"bumpp:12.3.0"
 		"better-sqlite3:13.2.0"
 		"corepack:0.37.0"
-		"eas-cli:28.2.0"
+		"eas-cli:28.5.0"
 		"generate-license:1.0.0"
 		"generate:0.14.0"
-		"mac-ocr:1.2.1"
+		"mac-ocr:2.0.1"
 		"nlf:2.1.1"
 		"npm-check-updates:23.1.1"
 		"npm:12.2.3"
@@ -140,7 +140,7 @@ main() {
 		"portless:0.19.0"
 		"sql.js:1.17.0"
 		"systray2:2.1.4"
-		"vercel:69.0.0"
+		"vercel:69.8.0"
 	)
 
 	local -a all=()

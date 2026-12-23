@@ -20,15 +20,58 @@ Combo  =  hold Right-Cmd   or   double-tap Left-Cmd
 
 First letter of the thing:
 
-| Key | Opens       | Remember                          |
-| --- | ----------- | --------------------------------- |
-| `e` | Zen         | brows**e**r                       |
-| `t` | Ghostty     | **t**erminal (app may be missing) |
-| `f` | Finder      | **f**iles                         |
-| `m` | Mailspring  | **m**ail                          |
-| `n` | Notes       | **n**otes                         |
-| `d` | ~/Downloads | **d**ownloads                     |
-| `h` | ~           | **h**ome                          |
+| Key | Opens            | Remember                          |
+| --- | ---------------- | --------------------------------- |
+| `e` | Zen              | brows**e**r                       |
+| `t` | Ghostty          | **t**erminal (app may be missing) |
+| `f` | Finder           | **f**iles                         |
+| `m` | Mailspring       | **m**ail                          |
+| `n` | Notes            | **n**otes                         |
+| `d` | ~/Downloads      | **d**ownloads                     |
+| `h` | ~                | **h**ome                          |
+| `w` | Window group     | **w**indow moves (see below)      |
+| `a` | Amp              | **a**mp                           |
+| `b` | Brave            | **b**rave                         |
+| `c` | Claude Duet      | **c**laude                        |
+| `g` | ChatGPT          | **G**PT                           |
+| `k` | Activity Monitor | tas**k**                          |
+| `l` | Alacritty        | a**l**acritty                     |
+| `o` | Oak              | **O**ak                           |
+| `r` | Spotify          | **r**adio                         |
+| `s` | Slack            | **s**lack                         |
+| `u` | Teams            | no free letter left; near `t`     |
+| `x` | Rex              | re**x**                           |
+| `y` | Chrome Canary    | canar**y**                        |
+| `z` | Delta            | **z**ed's agent                   |
+
+Same apps as the `hyper+letter` hotkeys below, with the same tricks where the
+letter was free (`g`, `k`, `r`, `z`). `t`/`d`/`w`/`m` were already taken in
+Combo, so Teams, Rex and Chrome Canary use `u`, `x` and `y`.
+
+## Combo: window (`w`)
+
+Hold Right-Cmd, press `w`, then the keys below. Tuna's built-in window actions
+move the front window — Rectangle is not needed (or installed) for these. The
+`1`/`2`/`3` layout matches the old Leader Key window group.
+
+| Key                         | Moves the window to                |
+| --------------------------- | ---------------------------------- |
+| `w 1`                       | Maximize                           |
+| `w 2 1` / `w 2 2`           | Left half / Right half             |
+| `w 2 7` / `w 2 8`           | Top-left / Top-right quarter       |
+| `w 2 9` / `w 2 0`           | Bottom-left / Bottom-right quarter |
+| `w 3 1` / `w 3 2` / `w 3 3` | First / Center / Last third        |
+| `w 3 9` / `w 3 0`           | First / Last two-thirds            |
+| `w c`                       | Center (keeps size)                |
+| `w a`                       | Center at 75% width/height         |
+| `w t` / `w b`               | Top half / Bottom half             |
+| `w h`                       | Maximize height                    |
+| `w r`                       | Restore previous frame             |
+| `w n` / `w p`               | Next / Previous display            |
+
+Not copied from Rectangle: larger/smaller (`ctrl+opt+=` / `ctrl+opt+-`) have no
+Tuna native action, and the todo keys were off. On a dinky-tiled window dinky
+pulls the frame back within seconds; these keys stick on floating windows.
 
 ## Hyper + key (jump to an app)
 

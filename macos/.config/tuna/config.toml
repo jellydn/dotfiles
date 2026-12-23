@@ -117,13 +117,509 @@ key = 'h'
         subjectIdentifiers = [ 'path:/Users/huynhdung' ]
         type = 'savedCommand'
 
+[[comboMode.bindings]]
+key = 'w'
+label = 'Window'
+
+    [comboMode.bindings.destination]
+    type = 'group'
+
+        [[comboMode.bindings.destination.bindings]]
+        key = '1'
+        label = 'Maximize'
+
+            [comboMode.bindings.destination.bindings.destination]
+            type = 'command'
+
+                [comboMode.bindings.destination.bindings.destination.command]
+                actionIdentifier = 'tuna.common-actions/run'
+                behavior = 'run'
+                presentation = 'automatic'
+                subjectIdentifiers = [ 'tuna.window-management/maximize' ]
+                type = 'savedCommand'
+
+        [[comboMode.bindings.destination.bindings]]
+        key = '2'
+        label = 'Two Columns'
+
+            [comboMode.bindings.destination.bindings.destination]
+            type = 'group'
+
+                [[comboMode.bindings.destination.bindings.destination.bindings]]
+                key = '1'
+                label = 'Left Half'
+
+                    [comboMode.bindings.destination.bindings.destination.bindings.destination]
+                    type = 'command'
+
+                        [comboMode.bindings.destination.bindings.destination.bindings.destination.command]
+                        actionIdentifier = 'tuna.common-actions/run'
+                        behavior = 'run'
+                        presentation = 'automatic'
+                        subjectIdentifiers = [ 'tuna.window-management/left-half' ]
+                        type = 'savedCommand'
+
+                [[comboMode.bindings.destination.bindings.destination.bindings]]
+                key = '2'
+                label = 'Right Half'
+
+                    [comboMode.bindings.destination.bindings.destination.bindings.destination]
+                    type = 'command'
+
+                        [comboMode.bindings.destination.bindings.destination.bindings.destination.command]
+                        actionIdentifier = 'tuna.common-actions/run'
+                        behavior = 'run'
+                        presentation = 'automatic'
+                        subjectIdentifiers = [ 'tuna.window-management/right-half' ]
+                        type = 'savedCommand'
+
+                [[comboMode.bindings.destination.bindings.destination.bindings]]
+                key = '7'
+                label = 'Top Left Quarter'
+
+                    [comboMode.bindings.destination.bindings.destination.bindings.destination]
+                    type = 'command'
+
+                        [comboMode.bindings.destination.bindings.destination.bindings.destination.command]
+                        actionIdentifier = 'tuna.common-actions/run'
+                        behavior = 'run'
+                        presentation = 'automatic'
+                        subjectIdentifiers = [ 'tuna.window-management/top-left-quarter' ]
+                        type = 'savedCommand'
+
+                [[comboMode.bindings.destination.bindings.destination.bindings]]
+                key = '8'
+                label = 'Top Right Quarter'
+
+                    [comboMode.bindings.destination.bindings.destination.bindings.destination]
+                    type = 'command'
+
+                        [comboMode.bindings.destination.bindings.destination.bindings.destination.command]
+                        actionIdentifier = 'tuna.common-actions/run'
+                        behavior = 'run'
+                        presentation = 'automatic'
+                        subjectIdentifiers = [ 'tuna.window-management/top-right-quarter' ]
+                        type = 'savedCommand'
+
+                [[comboMode.bindings.destination.bindings.destination.bindings]]
+                key = '9'
+                label = 'Bottom Left Quarter'
+
+                    [comboMode.bindings.destination.bindings.destination.bindings.destination]
+                    type = 'command'
+
+                        [comboMode.bindings.destination.bindings.destination.bindings.destination.command]
+                        actionIdentifier = 'tuna.common-actions/run'
+                        behavior = 'run'
+                        presentation = 'automatic'
+                        subjectIdentifiers = [ 'tuna.window-management/bottom-left-quarter' ]
+                        type = 'savedCommand'
+
+                [[comboMode.bindings.destination.bindings.destination.bindings]]
+                key = '0'
+                label = 'Bottom Right Quarter'
+
+                    [comboMode.bindings.destination.bindings.destination.bindings.destination]
+                    type = 'command'
+
+                        [comboMode.bindings.destination.bindings.destination.bindings.destination.command]
+                        actionIdentifier = 'tuna.common-actions/run'
+                        behavior = 'run'
+                        presentation = 'automatic'
+                        subjectIdentifiers = [ 'tuna.window-management/bottom-right-quarter' ]
+                        type = 'savedCommand'
+
+        [[comboMode.bindings.destination.bindings]]
+        key = '3'
+        label = 'Three Columns'
+
+            [comboMode.bindings.destination.bindings.destination]
+            type = 'group'
+
+                [[comboMode.bindings.destination.bindings.destination.bindings]]
+                key = '1'
+                label = 'First Third'
+
+                    [comboMode.bindings.destination.bindings.destination.bindings.destination]
+                    type = 'command'
+
+                        [comboMode.bindings.destination.bindings.destination.bindings.destination.command]
+                        actionIdentifier = 'tuna.common-actions/run'
+                        behavior = 'run'
+                        presentation = 'automatic'
+                        subjectIdentifiers = [ 'tuna.window-management/first-third' ]
+                        type = 'savedCommand'
+
+                [[comboMode.bindings.destination.bindings.destination.bindings]]
+                key = '2'
+                label = 'Center Third'
+
+                    [comboMode.bindings.destination.bindings.destination.bindings.destination]
+                    type = 'command'
+
+                        [comboMode.bindings.destination.bindings.destination.bindings.destination.command]
+                        actionIdentifier = 'tuna.common-actions/run'
+                        behavior = 'run'
+                        presentation = 'automatic'
+                        subjectIdentifiers = [ 'tuna.window-management/center-third' ]
+                        type = 'savedCommand'
+
+                [[comboMode.bindings.destination.bindings.destination.bindings]]
+                key = '3'
+                label = 'Last Third'
+
+                    [comboMode.bindings.destination.bindings.destination.bindings.destination]
+                    type = 'command'
+
+                        [comboMode.bindings.destination.bindings.destination.bindings.destination.command]
+                        actionIdentifier = 'tuna.common-actions/run'
+                        behavior = 'run'
+                        presentation = 'automatic'
+                        subjectIdentifiers = [ 'tuna.window-management/last-third' ]
+                        type = 'savedCommand'
+
+                [[comboMode.bindings.destination.bindings.destination.bindings]]
+                key = '9'
+                label = 'First Two Thirds'
+
+                    [comboMode.bindings.destination.bindings.destination.bindings.destination]
+                    type = 'command'
+
+                        [comboMode.bindings.destination.bindings.destination.bindings.destination.command]
+                        actionIdentifier = 'tuna.common-actions/run'
+                        behavior = 'run'
+                        presentation = 'automatic'
+                        subjectIdentifiers = [ 'tuna.window-management/first-two-thirds' ]
+                        type = 'savedCommand'
+
+                [[comboMode.bindings.destination.bindings.destination.bindings]]
+                key = '0'
+                label = 'Last Two Thirds'
+
+                    [comboMode.bindings.destination.bindings.destination.bindings.destination]
+                    type = 'command'
+
+                        [comboMode.bindings.destination.bindings.destination.bindings.destination.command]
+                        actionIdentifier = 'tuna.common-actions/run'
+                        behavior = 'run'
+                        presentation = 'automatic'
+                        subjectIdentifiers = [ 'tuna.window-management/last-two-thirds' ]
+                        type = 'savedCommand'
+
+        [[comboMode.bindings.destination.bindings]]
+        key = 'c'
+        label = 'Center'
+
+            [comboMode.bindings.destination.bindings.destination]
+            type = 'command'
+
+                [comboMode.bindings.destination.bindings.destination.command]
+                actionIdentifier = 'tuna.common-actions/run'
+                behavior = 'run'
+                presentation = 'automatic'
+                subjectIdentifiers = [ 'tuna.window-management/center' ]
+                type = 'savedCommand'
+
+        [[comboMode.bindings.destination.bindings]]
+        key = 'a'
+        label = 'Center 75%'
+
+            [comboMode.bindings.destination.bindings.destination]
+            type = 'command'
+
+                [comboMode.bindings.destination.bindings.destination.command]
+                actionIdentifier = 'tuna.common-actions/run'
+                behavior = 'run'
+                presentation = 'automatic'
+                subjectIdentifiers = [ 'tuna.window-management/almost-maximize' ]
+                type = 'savedCommand'
+
+        [[comboMode.bindings.destination.bindings]]
+        key = 't'
+        label = 'Top Half'
+
+            [comboMode.bindings.destination.bindings.destination]
+            type = 'command'
+
+                [comboMode.bindings.destination.bindings.destination.command]
+                actionIdentifier = 'tuna.common-actions/run'
+                behavior = 'run'
+                presentation = 'automatic'
+                subjectIdentifiers = [ 'tuna.window-management/top-half' ]
+                type = 'savedCommand'
+
+        [[comboMode.bindings.destination.bindings]]
+        key = 'b'
+        label = 'Bottom Half'
+
+            [comboMode.bindings.destination.bindings.destination]
+            type = 'command'
+
+                [comboMode.bindings.destination.bindings.destination.command]
+                actionIdentifier = 'tuna.common-actions/run'
+                behavior = 'run'
+                presentation = 'automatic'
+                subjectIdentifiers = [ 'tuna.window-management/bottom-half' ]
+                type = 'savedCommand'
+
+        [[comboMode.bindings.destination.bindings]]
+        key = 'h'
+        label = 'Maximize Height'
+
+            [comboMode.bindings.destination.bindings.destination]
+            type = 'command'
+
+                [comboMode.bindings.destination.bindings.destination.command]
+                actionIdentifier = 'tuna.common-actions/run'
+                behavior = 'run'
+                presentation = 'automatic'
+                subjectIdentifiers = [ 'tuna.window-management/maximize-height' ]
+                type = 'savedCommand'
+
+        [[comboMode.bindings.destination.bindings]]
+        key = 'r'
+        label = 'Restore'
+
+            [comboMode.bindings.destination.bindings.destination]
+            type = 'command'
+
+                [comboMode.bindings.destination.bindings.destination.command]
+                actionIdentifier = 'tuna.common-actions/run'
+                behavior = 'run'
+                presentation = 'automatic'
+                subjectIdentifiers = [ 'tuna.window-management/restore' ]
+                type = 'savedCommand'
+
+        [[comboMode.bindings.destination.bindings]]
+        key = 'n'
+        label = 'Next Display'
+
+            [comboMode.bindings.destination.bindings.destination]
+            type = 'command'
+
+                [comboMode.bindings.destination.bindings.destination.command]
+                actionIdentifier = 'tuna.common-actions/run'
+                behavior = 'run'
+                presentation = 'automatic'
+                subjectIdentifiers = [ 'tuna.window-management/next-display' ]
+                type = 'savedCommand'
+
+        [[comboMode.bindings.destination.bindings]]
+        key = 'p'
+        label = 'Previous Display'
+
+            [comboMode.bindings.destination.bindings.destination]
+            type = 'command'
+
+                [comboMode.bindings.destination.bindings.destination.command]
+                actionIdentifier = 'tuna.common-actions/run'
+                behavior = 'run'
+                presentation = 'automatic'
+                subjectIdentifiers = [ 'tuna.window-management/previous-display' ]
+                type = 'savedCommand'
+
+[[comboMode.bindings]]
+iconPath = '/Applications/Amp.app'
+key = 'a'
+label = 'Amp'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/Amp.app' ]
+        type = 'savedCommand'
+
+[[comboMode.bindings]]
+iconPath = '/Applications/Brave Browser.app'
+key = 'b'
+label = 'Brave'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/Brave Browser.app' ]
+        type = 'savedCommand'
+
+[[comboMode.bindings]]
+iconPath = '/Applications/Claude Duet.app'
+key = 'c'
+label = 'Claude Duet'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/Claude Duet.app' ]
+        type = 'savedCommand'
+
+[[comboMode.bindings]]
+iconPath = '/Applications/ChatGPT.app'
+key = 'g'
+label = 'ChatGPT'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/ChatGPT.app' ]
+        type = 'savedCommand'
+
+[[comboMode.bindings]]
+iconPath = '/System/Applications/Utilities/Activity Monitor.app'
+key = 'k'
+label = 'Activity Monitor'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//System/Applications/Utilities/Activity Monitor.app' ]
+        type = 'savedCommand'
+
+[[comboMode.bindings]]
+iconPath = '/Applications/Alacritty.app'
+key = 'l'
+label = 'Alacritty'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/Alacritty.app' ]
+        type = 'savedCommand'
+
+[[comboMode.bindings]]
+iconPath = '/Applications/Oak.app'
+key = 'o'
+label = 'Oak'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/Oak.app' ]
+        type = 'savedCommand'
+
+[[comboMode.bindings]]
+iconPath = '/Applications/Spotify.app'
+key = 'r'
+label = 'Spotify'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/Spotify.app' ]
+        type = 'savedCommand'
+
+[[comboMode.bindings]]
+iconPath = '/Applications/Slack.app'
+key = 's'
+label = 'Slack'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/Slack.app' ]
+        type = 'savedCommand'
+
+[[comboMode.bindings]]
+iconPath = '/Applications/Microsoft Teams.app'
+key = 'u'
+label = 'Teams'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/Microsoft Teams.app' ]
+        type = 'savedCommand'
+
+[[comboMode.bindings]]
+iconPath = '/Applications/Rex.app'
+key = 'x'
+label = 'Rex'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/Rex.app' ]
+        type = 'savedCommand'
+
+[[comboMode.bindings]]
+iconPath = '/Applications/Google Chrome Canary.app'
+key = 'y'
+label = 'Chrome Canary'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/Google Chrome Canary.app' ]
+        type = 'savedCommand'
+
+[[comboMode.bindings]]
+iconPath = '/Applications/Delta.app'
+key = 'z'
+label = 'Delta'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/Delta.app' ]
+        type = 'savedCommand'
+
 [hotkeys.app.activate]
 carbonKeyCode = 49
 carbonModifiers = 256
 
 [hotkeys.app.comboMode]
-carbonKeyCode = 4
-carbonModifiers = 6656
+carbonKeyCode = 39
+carbonModifiers = 6912
 
 [hotkeys.app.dictation]
 carbonKeyCode = 49
@@ -201,20 +697,6 @@ id = '46DCD1EA-F7B8-45F9-AE69-32A96379A900'
 
     [hotkeys.custom.shortcut]
     carbonKeyCode = 5
-    carbonModifiers = 6912
-
-[[hotkeys.custom]]
-id = '4E9D42E8-EEB7-46C9-981B-6015A8E871CB'
-
-    [hotkeys.custom.command]
-    actionIdentifier = 'tuna.common-actions/open'
-    behavior = 'run'
-    presentation = 'automatic'
-    subjectIdentifiers = [ 'tuna.applications//Applications/Kiri.app' ]
-    type = 'savedCommand'
-
-    [hotkeys.custom.shortcut]
-    carbonKeyCode = 40
     carbonModifiers = 6912
 
 [[hotkeys.custom]]
@@ -404,7 +886,6 @@ appPresentationMode = 'never'
 comboModeDoublePressTrigger = 'leftCommand'
 comboModeModifierTrigger = 'rightCommand'
 comboModeThemeStyle = 'breadcrumb'
-comboModeTriggerType = 'disabled'
 dictationActivationMode = 'toggle'
 mainWindowAnimationsEnabled = false
 talkModeTriggerType = 'disabled'
@@ -415,3 +896,9 @@ catalogIdentifier = 'tuna.prompts'
 
     [catalogSettings.values]
     Provider = 'apple'
+
+[[catalogSettings]]
+catalogIdentifier = 'tuna.window-management'
+
+    [catalogSettings.values]
+    AlmostMaximizePercentage = '75'

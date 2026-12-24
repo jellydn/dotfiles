@@ -34,7 +34,7 @@ Coding agents, on the external display next to the work ones:
 
 | Key     | Workspace  | Apps                                                                         |
 | ------- | ---------- | ---------------------------------------------------------------------------- |
-| `opt+a` | **A**gents | Amp, Delta, T3 Code, ChatGPT/Codex, Grok Bot, Orca (by name, once installed) |
+| `opt+a` | **A**gents | Amp, Delta, T3 Code, ChatGPT/Codex, Grok Bot, Claude Duet, Orca (by name, once installed) |
 
 Floating: Finder, System Settings, dialogs, QEMU and anything that cannot go full screen.
 Floating windows keep whatever frame they have; dinky does not reset it.

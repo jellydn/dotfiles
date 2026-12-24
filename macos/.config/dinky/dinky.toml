@@ -223,6 +223,12 @@ run = 'move-window-to-workspace 9 --follow'
 app-id = 'com.openai.codex'
 run = 'move-window-to-workspace 9 --follow'
 
+# Claude Duet calls itself Aibo in its bundle. It runs an agent and reads the
+# files that agent works on, so it sits with the agents, not with the editors.
+[[rules]]
+app-id = 'com.anthropic.aibo.macOS'
+run = 'move-window-to-workspace 9 --follow'
+
 [[rules]]
 app-id = 'com.anysphere.sand'
 run = 'move-window-to-workspace 9 --follow'

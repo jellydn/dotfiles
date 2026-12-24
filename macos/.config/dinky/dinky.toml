@@ -3,10 +3,11 @@
 # A key you leave out keeps the value shown here.
 # Every key and command: https://dinky.rodeo/configuration/
 #
-# Workspaces mirror the FlashSpace profile in ../flashspace/profiles.json:
-# same eight workspaces, same Option+letter keys, same assign keys.
-# Where FlashSpace hid and showed apps, dinky switches native Spaces, so the
-# app lists become [[rules]] that send a new window to its workspace.
+# Workspaces follow the FlashSpace profile in ../flashspace/profiles.json:
+# same Option+letter keys and assign keys, with agents given a ninth workspace
+# since. Where FlashSpace hid and showed apps, dinky switches native Spaces, so
+# the app lists become [[rules]] that send a new window to its workspace.
+# The [hooks] startup script below re-applies those rules to restored windows.
 
 start-at-login = true
 workspaces = 9                  # 1 Code, 2 Browser, 3 Terminal, 4 Email, 5 Tools | 6 Work, 7 Chat, 8 Relax | 9 Agents
@@ -15,6 +16,16 @@ default-layout = 'tiles'        # tiles (dwindle) | dwindle | accordion | fixed 
 default-tiling = true           # false leaves workspaces untiled unless overridden
 float-windows-without-fullscreen = true   # progress windows, About, Calculator and the like float
 fullscreen-width = 1.0          # share of the width a fullscreen window, or a window alone, takes, centred
+
+# Run on events. A [[rules]] command runs once, when a window first appears, so a
+# window macOS restores at login can be there before dinky has read the windows:
+# its rule never runs and it keeps whatever Space macOS gave it. That is how
+# Slack or Mailspring landed on another workspace after a restart. At startup
+# the script below reads this file's workspace rules and moves only the windows
+# that are on the wrong workspace, in five passes over the first minute so apps
+# a login item opens late are included too.
+[hooks]
+startup = ['exec-and-forget ~/.config/dinky/assign-workspaces.sh']
 
 # Mail and chat activate in the background when a message arrives. Following them
 # moved the workspace with no key pressed, so they keep their windows in place;

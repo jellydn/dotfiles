@@ -613,7 +613,7 @@ Nine native Spaces, Option + first letter. Full cheat sheet: [`macos/.config/din
 
 `ctrl+opt+cmd+letter` moves the front window to that workspace · `ctrl+opt+cmd+hjkl` or `opt+ctrl+arrows` focus · `opt+tab` back to the previous workspace · `ctrl+←/→` previous and next · `opt+,` accordion · `opt+/` tiles.
 
-A new window lands on its workspace's Space by rule, from the 68 app rules in `macos/.config/dinky/dinky.toml`. Menu bar and HUD apps — Neat, BetterDisplay, CodexBar, Flux, Oak, Tailscale and the rest — float instead, and mail and chat are excluded from following app activation so a background sync cannot move you.
+A new window lands on its workspace's Space by rule, from the 71 app rules in `macos/.config/dinky/dinky.toml`. A window macOS restores at login is re-assigned by `assign-workspaces.sh` from the `[hooks] startup` hook, so a restart no longer leaves Slack or Mailspring on another workspace. Menu bar and HUD apps — Neat, BetterDisplay, CodexBar, Flux, Oak, Tailscale and the rest — float instead, and mail and chat are excluded from following app activation so a background sync cannot move you.
 
 ### Tuna (launcher)
 

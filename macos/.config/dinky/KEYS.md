@@ -1,6 +1,6 @@
 # dinky keys
 
-Workspaces are **native Spaces**, numbered 1-8. Switching is **Option + the first letter**,
+Workspaces are **native Spaces**, numbered 1-9. Switching is **Option + the first letter**,
 assigning the front window is the same letter with **Ctrl+Opt+Cmd** — the same keys
 FlashSpace used (see `../flashspace/KEYS.md`).
 
@@ -85,7 +85,33 @@ windows and the remaining floating windows do not need free positioning.
 
 Config: `macos/.config/dinky/dinky.toml`, linked as `~/.config/dinky`.
 
+## Assignments after a restart
+
+dinky runs a `[[rules]]` command once, when a window first appears. macOS restores
+app windows at login before dinky has read the windows, so a restored window
+never sees its rule and keeps whatever Space macOS gave it. That is why Slack or
+Mailspring used to turn up on another workspace after a restart.
+
+`[hooks] startup` runs `assign-workspaces.sh`, which reads the workspace rules
+from `dinky.toml` and moves only the windows that are on the wrong workspace. It
+makes five passes over the first minute, so apps that login items start late are
+included. Every move lands in `~/Library/Logs/dinky-assign.log`:
+
+```sh
+tail -5 ~/Library/Logs/dinky-assign.log
+dinky list-windows --all --format '%{workspace}%{tab}%{app-name}%{newline}' | sort -n
+```
+
+Because it enforces the declared workspace, a window moved by hand goes back to
+its rule's workspace the next time dinky starts. Change the rule, not the window.
+
 ## When something looks broken
+
+**A window is on the wrong workspace after a restart.** The startup report in
+`~/Library/Logs/dinky-assign.log` names each window it moved and which pass did
+it. No file at all means the hook did not run: check that
+`~/.config/dinky/assign-workspaces.sh` is executable and that `dinky doctor`
+still parses the `[hooks]` table.
 
 **A workspace switch reports success but nothing moves.** The log
 (`~/Library/Logs/dinky.log`) then shows `gave up on Space N; waiting for pending

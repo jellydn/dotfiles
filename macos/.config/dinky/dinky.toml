@@ -181,6 +181,18 @@ run = 'layout floating'
 app-id = 'com.brnbw.Tuna'
 run = 'layout floating'
 
+[[rules]]
+app-id = 'pro.bettercmdtab.BetterCmdTab'
+run = 'layout floating'
+
+[[rules]]
+app-id = 'com.calmmouse.app'
+run = 'layout floating'
+
+[[rules]]
+app-id = 'com.plexapp.plexmediaserver'
+run = 'layout floating'
+
 # Hex and Llama are menu bar apps too, but their windows are real workspaces,
 # so they stay tiled.
 
@@ -421,6 +433,69 @@ run = 'move-window-to-workspace 5 --follow'
 app-id = 'com.apple.Image_Capture'
 run = 'move-window-to-workspace 5 --follow'
 
+# Tools, the apps installed here that had no rule and so landed wherever a
+# window happened to open. Hex and Llama are menu bar apps, but their windows
+# are real workspaces that benefit from tiling.
+[[rules]]
+app-id = 'anomaly.hex'
+run = 'move-window-to-workspace 5 --follow'
+
+[[rules]]
+app-id = 'app.llama.Llama'
+run = 'move-window-to-workspace 5 --follow'
+
+[[rules]]
+app-id = 'org.deskflow.deskflow'
+run = 'move-window-to-workspace 5 --follow'
+
+[[rules]]
+app-id = 'ch.protonvpn.mac'
+run = 'move-window-to-workspace 5 --follow'
+
+[[rules]]
+app-id = 'com.electron.exodus'
+run = 'move-window-to-workspace 5 --follow'
+
+[[rules]]
+app-id = 'io.github.jellydn.folderlens'
+run = 'move-window-to-workspace 5 --follow'
+
+[[rules]]
+app-id = 'io.github.jellydn.retone'
+run = 'move-window-to-workspace 5 --follow'
+
+[[rules]]
+app-id = 'io.github.jellydn.xteink-desktop'
+run = 'move-window-to-workspace 5 --follow'
+
+[[rules]]
+app-id = 'io.getpurge.app'
+run = 'move-window-to-workspace 5 --follow'
+
+[[rules]]
+app-id = 'me.paolino.fastsapp'
+run = 'move-window-to-workspace 5 --follow'
+
+[[rules]]
+app-id = 'com.sofriendly.crosspoint.unlocker'
+run = 'move-window-to-workspace 5 --follow'
+
+[[rules]]
+app-id = 'com.raspberrypi.rpi-imager'
+run = 'move-window-to-workspace 5 --follow'
+
+[[rules]]
+app-id = 'com.apple.SFSymbols'
+run = 'move-window-to-workspace 5 --follow'
+
+[[rules]]
+app-id = 'com.alienator88.Pearcleaner'
+run = 'move-window-to-workspace 5 --follow'
+
+[[rules]]
+app-id = 'org.pqrs.Karabiner-EventViewer'
+run = 'move-window-to-workspace 5 --follow'
+
 # --- workspace 6: Work ------------------------------------------------------
 [[rules]]
 app-id = 'com.tinyspeck.slackmacgap'
@@ -478,6 +553,10 @@ run = 'move-window-to-workspace 8 --follow'
 
 [[rules]]
 app-id = 'com.apple.iBooksX'
+run = 'move-window-to-workspace 8 --follow'
+
+[[rules]]
+app-id = 'com.libretro.RetroArch'
 run = 'move-window-to-workspace 8 --follow'
 
 [mode.main]

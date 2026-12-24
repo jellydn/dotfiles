@@ -19,7 +19,7 @@ External 4K (`S24R35xFZ`) — focused work:
 | `opt+b` | **B**rowser  | Brave, Zen, Chrome, Safari, Ladybird                                                                                                                                                                                                                                                                                                                                                                |
 | `opt+t` | **T**erminal | Ghostty, Alacritty, Rex, Terminal, Termius                                                                                                                                                                                                                                                                                                                                                          |
 | `opt+e` | **E**mail    | Mailspring, Mail                                                                                                                                                                                                                                                                                                                                                                                    |
-| `opt+g` | Tools        | Kiri, Notes, Navicat, ChatGPT Classic, Vial, Karabiner, Preview, Headlamp, PHP Monitor, FileZilla, Calendar, Reminders, LibreOffice, Excel, TextEdit, Dictionary, Font Book, Freeform, The Unarchiver, Activity Monitor, Disk Utility, Console, System Information, App Store, Passwords, AirPort Utility, Audio MIDI Setup, ColorSync, Digital Color Meter, Bluetooth File Exchange, Image Capture |
+| `opt+g` | Tools        | Kiri, Notes, Navicat, ChatGPT Classic, Vial, Karabiner, Preview, Headlamp, PHP Monitor, FileZilla, Calendar, Reminders, LibreOffice, Excel, TextEdit, Dictionary, Font Book, Freeform, The Unarchiver, Activity Monitor, Disk Utility, Console, System Information, App Store, Passwords, AirPort Utility, Audio MIDI Setup, ColorSync, Digital Color Meter, Bluetooth File Exchange, Image Capture, Hex, Llama, Deskflow, ProtonVPN, Exodus, FolderLens, Retone, Xteink Desktop, Xteink Unlocker, Purge, ZapFast, Raspberry Pi Imager, SF Symbols, Pearcleaner, Karabiner-EventViewer |
 
 Laptop (`Built-in Retina Display`) — comms and downtime. While the lid is closed these
 fall back to the main display:
@@ -28,7 +28,7 @@ fall back to the main display:
 | ------- | --------- | -------------------------------------------------- |
 | `opt+w` | **W**ork  | Slack, Teams                                       |
 | `opt+m` | Chat      | Telegram, Messages, FaceTime, Phone, Contacts      |
-| `opt+r` | **R**elax | Discord, Spotify, Music, TV, Podcasts, News, Books |
+| `opt+r` | **R**elax | Discord, Spotify, Music, TV, Podcasts, News, Books, RetroArch |
 
 Coding agents, on the external display next to the work ones:
 
@@ -151,7 +151,8 @@ to be glanced at and dismissed. A `layout floating` rule decides before the
 window is placed, so it never tiles even for a moment.
 
 Finder · System Settings · Neat · BetterDisplay · CodexBar · Flux · Oak ·
-Tailscale · GoTiengViet · lghub · keybinder · Poof · dinky · Rectangle · Tuna
+Tailscale · GoTiengViet · lghub · keybinder · Poof · dinky · Rectangle · Tuna ·
+BetterCmdTab · CalmMouse · Plex Media Server
 
 FlashSpace floated only Finder, System Settings, FlashSpace and Tuna; the rest
 are menu bar agents (`LSUIElement`) found on this machine.
